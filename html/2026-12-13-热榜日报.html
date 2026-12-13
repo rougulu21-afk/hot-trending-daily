@@ -1,0 +1,2306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026-12-13 每日热榜日报</title>
+    <style>
+        :root {
+            --primary: #1a73e8;
+            --secondary: #5f6368;
+            --bg: #f8f9fa;
+            --card-bg: #ffffff;
+            --border: #e8eaed;
+            --text: #202124;
+            --text-light: #5f6368;
+            --baidu-color: #2932e1;
+            --kr-color: #f4503e;
+            --douyin-color: #00f2ea;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 头部 */
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            margin-bottom: 40px;
+            border-radius: 16px;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .header .date {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 16px;
+        }
+
+        .header .sources {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+            opacity: 0.85;
+        }
+
+        .header .source-item {
+            background: rgba(255,255,255,0.2);
+            padding: 6px 16px;
+            border-radius: 20px;
+        }
+
+        /* Tab 切换 */
+        .tab-container {
+            margin-top: 30px;
+        }
+
+        .tab-nav {
+            display: flex;
+            gap: 8px;
+            background: var(--card-bg);
+            padding: 8px;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            margin-bottom: 24px;
+        }
+
+        .tab-btn {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 20px;
+            border: none;
+            background: transparent;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text-light);
+            transition: all 0.2s;
+        }
+
+        .tab-btn:hover {
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .tab-icon {
+            font-size: 1.2rem;
+        }
+
+        .tab-name {
+            font-weight: 600;
+        }
+
+        .tab-count {
+            background: rgba(255,255,255,0.3);
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+        }
+
+        .tab-btn:not(.active) .tab-count {
+            background: var(--bg);
+            color: var(--text-light);
+        }
+
+        /* Tab 内容 */
+        .tab-content {
+            min-height: 400px;
+        }
+
+        .tab-panel {
+            display: none;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        /* 卡片 */
+        .card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 14px;
+            border: 1px solid var(--border);
+            transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-color: var(--primary);
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .rank {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: white;
+        }
+
+        .rank.top1 { background: linear-gradient(135deg, #f7971e, #f5af19); }
+        .rank.top2 { background: linear-gradient(135deg, #667eea, #764ba2); }
+        .rank.top3 { background: linear-gradient(135deg, #11998e, #38ef7d); }
+        .rank.normal { background: var(--border); color: var(--text-light); }
+
+        .card-title {
+            flex: 1;
+            font-size: 1rem;
+            font-weight: 600;
+            line-height: 1.4;
+            color: var(--text);
+        }
+
+        .card-title a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .card-title a:hover {
+            color: var(--primary);
+        }
+
+        .card-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .card-cover {
+            width: 100%;
+            height: 160px;
+            border-radius: 8px;
+            object-fit: cover;
+            background: var(--bg);
+        }
+
+        .card-summary {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: auto;
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+        }
+
+        .hot-value {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            font-weight: 600;
+            color: #ea4335;
+            font-size: 0.9rem;
+        }
+
+        .hot-value::before {
+            content: "🔥";
+            font-size: 0.85rem;
+        }
+
+        .card-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .card-link:hover {
+            text-decoration: underline;
+        }
+
+        /* 页脚 */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-light);
+            font-size: 0.85rem;
+        }
+
+        /* 卡片网格 */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 16px;
+        }
+
+        /* 响应式 - 手机单列 */
+        @media (max-width: 768px) {
+            .container {
+                padding: 12px;
+            }
+
+            .header {
+                padding: 24px 16px;
+                margin-bottom: 24px;
+            }
+
+            .header h1 {
+                font-size: 1.6rem;
+            }
+
+            .tab-nav {
+                flex-direction: column;
+                gap: 6px;
+            }
+
+            .tab-btn {
+                padding: 10px 16px;
+            }
+
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* 加载状态 */
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-light);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📊 每日热榜日报</h1>
+            <div class="date">2026-12-13 · 早间版</div>
+            <div class="sources">
+                <span class="source-item">📰 36氪</span>
+                <span class="source-item">🔍 百度</span>
+                <span class="source-item">🎵 抖音</span>
+            </div>
+        </header>
+
+        <div class="tab-container">
+            <div class="tab-nav">
+
+                <button class="tab-btn active" data-tab="kr" onclick="switchTab('kr')">
+                    <span class="tab-icon">📰</span>
+                    <span class="tab-name">36氪</span>
+                    <span class="tab-count">12</span>
+                </button>
+
+                <button class="tab-btn " data-tab="baidu" onclick="switchTab('baidu')">
+                    <span class="tab-icon">🔍</span>
+                    <span class="tab-name">百度</span>
+                    <span class="tab-count">51</span>
+                </button>
+
+                <button class="tab-btn " data-tab="douyin" onclick="switchTab('douyin')">
+                    <span class="tab-icon">🎵</span>
+                    <span class="tab-name">抖音</span>
+                    <span class="tab-count">49</span>
+                </button>
+
+            </div>
+            <div class="tab-content">
+
+                <div class="tab-panel active" id="tab-kr">
+                    <div class="card-grid">
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank top1">1</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4071802669650824" target="_blank" rel="noopener">如何在喧嚣的世界里推销自己</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261116/v2_08c285002a714c59b0c1277638a817a8@1694@ai_oswg828634oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" alt="如何在喧嚣的世界里推销自己" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">神译局</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">21,321阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4071802669650824" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank top2">2</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4109996474893827" target="_blank" rel="noopener">升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261213/v2_24798a3a41f94b3f8173eebf6ac9b518@000000@ai_oswg220426oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" alt="升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">智东西</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">17,717阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4109996474893827" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank top3">3</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4109077181597186" target="_blank" rel="noopener">《时代》年度人物的事，能叫偷书吗？</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261212/v2_9a657c99bced444b98152ae68f16f3be@000000@ai_oswg317140oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" alt="《时代》年度人物的事，能叫偷书吗？" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">爱范儿</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">13,621阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4109077181597186" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">4</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4110102037890566" target="_blank" rel="noopener">房费一两百元，配置过万也救不活电竞酒店?</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261213/v2_6e55e95bfc0a41d2a86e4ea0d048af39@000000_oswg142632oswg1280oswg585_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" alt="房费一两百元，配置过万也救不活电竞酒店?" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">新周刊</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">11,211阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4110102037890566" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">5</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4110345211397635" target="_blank" rel="noopener">200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261213/v2_19845325546b43b1a1e5d56938808023@000000_oswg114652oswg1280oswg545_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" alt="200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">新智元</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">10,310阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4110345211397635" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">6</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4110163670681093" target="_blank" rel="noopener">AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261213/v2_83e2be16ec6f4653a6f1372e87714163@000000_oswg77062oswg1080oswg459_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" alt="AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">新智元</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">9,701阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4110163670681093" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">7</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4110135068083969" target="_blank" rel="noopener">OpenAI震撼首发！AI开始创造人类读不懂的数学理论了</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261213/v2_1e5d320097f94140915f5e99dd9534e8@000000@ai_oswg211467oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" alt="OpenAI震撼首发！AI开始创造人类读不懂的数学理论了" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">机器之心</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">9,078阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4110135068083969" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">8</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4073560957326213" target="_blank" rel="noopener">如何利用 AI 打造你的"不公平优势"</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261117/v2_2fa864959f4d4b2180131eecaf44ba95@1694@ai_oswg836122oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg" alt="如何利用 AI 打造你的"不公平优势"" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">神译局</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">6,498阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4073560957326213" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">9</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4110512196355591" target="_blank" rel="noopener">一瓶水能聊 23 年，为啥他们都说 AI 费水？</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261213/v2_0bec4fe7d26642238e2b669eee59fdc0@000000_oswg102100oswg1280oswg545_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" alt="一瓶水能聊 23 年，为啥他们都说 AI 费水？" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">爱范儿</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">5,913阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4110512196355591" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">10</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4109965787678464" target="_blank" rel="noopener">中国公司全球化周报｜袁记食品登陆港交所 / 雷鸟创新宣布完成数亿元C轮融资</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261213/v2_56a4eb528b8a4adb9217e4eb3dc9786c@11918142_oswg741955oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" alt="中国公司全球化周报｜袁记食品登陆港交所 / 雷鸟创新宣布完成数亿元C轮融资" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">36氪出海</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">4,519阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4109965787678464" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">11</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4072520368034696" target="_blank" rel="noopener">财富的失衡：别再攀登错误的人生高峰</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261116/v2_f2e4870488e24a8986d0ce7526400d1a@5382598_oswg424297oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" alt="财富的失衡：别再攀登错误的人生高峰" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">神译局</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">3,734阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4072520368034696" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">12</span>
+                                <h3 class="card-title">
+                                    <a href="https://36kr.com/p/4110266226705920" target="_blank" rel="noopener">雅诗兰黛集团将抗老竞争推进医美前后场景｜最前线</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://img.36krcdn.com/hsossms/20261213/v2_f8fdf1910b8d46c3a188f916d57f43e2@5922386_oswg743272oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center" alt="雅诗兰黛集团将抗老竞争推进医美前后场景｜最前线" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">贺哲馨</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">2,040阅读</span>
+                                <a class="card-link" href="https://36kr.com/p/4110266226705920" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+                <div class="tab-panel " id="tab-baidu">
+                    <div class="card-grid">
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank top1">1</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%A6%BB%E4%BA%AC%E8%B5%B4%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">习近平离京赴迈阿密出席G20峰会</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e" alt="习近平离京赴迈阿密出席G20峰会" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日上午，国家主席习近平乘专机离开北京，应美国总统特朗普邀请，赴迈阿密出席二十国集团领导人第二十一次峰会。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">790万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%A6%BB%E4%BA%AC%E8%B5%B4%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank top2">2</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">南京大屠杀照片震动欧美</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/2de2ac73071da51cf2cbf70677355cf8" alt="南京大屠杀照片震动欧美" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">1938年，美国《生活》杂志刊出南京大屠杀照片。杂志收录了幼儿被炸死、大规模屠杀平民、同胞头颅被挂铁丝网等四张照片，震动欧美。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">780万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank top3">3</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">财政部：将适当提高养老金</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/ce5da9875148385cf1fe49417ab2051b" alt="财政部：将适当提高养老金" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">近日，财政部召开党组会议传达学习中央经济工作会议精神，明确2027年财政工作十大要点。会议指出明年要实施更积极有效的财政政策，发行超长期特别国债，化解地方债风险，并适当提高城乡居民基础养老金和退休人员基本养老金。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">771万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">4</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E7%9C%8B%E7%82%B9%E5%89%8D%E7%9E%BB&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">G20峰会看点前瞻</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/ca59de2393e972f1315dbdc2f238cd66" alt="G20峰会看点前瞻" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">应美利坚合众国总统特朗普邀请，国家主席习近平于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。哪些信息值得关注？一起来看。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">761万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E7%9C%8B%E7%82%B9%E5%89%8D%E7%9E%BB&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">5</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">湖北多地紧急通知可临时停课</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/c84e0666e49f7eaa4e3ae3d76a6c1f4e" alt="湖北多地紧急通知可临时停课" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">13日，湖北省气象台发布低温雨雪冰冻黄色预警，预计至15日该省降雪及冻雨强度增强。受此影响，武汉、随州、宜昌、荆州等多地教育局紧急通知，必要时可实施弹性上下学或临时停课。其中随州明确，14日起全市幼儿园停课，14日至16日义务教育阶段学校停课。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">752万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">6</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">特朗普：将为G20与会政要举行晚宴</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/ce6a456842c462a0ca5b4f294ca8a481" alt="特朗普：将为G20与会政要举行晚宴" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">当地时间12月12日，特朗普透露将在海湖庄园为G20与会政要举行晚宴， 他表示：场面一定会前所未有的盛大！</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">742万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">7</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E7%BD%95%E8%A7%81%E6%9A%B4%E9%9B%AA%E9%A2%84%E8%AD%A6%EF%BC%81%E5%A4%9A%E6%9D%A1%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90%E6%99%AF%E5%8C%BA%E9%97%AD%E5%9B%AD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">罕见暴雪预警！多条铁路停运景区闭园</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/a0588f5576cced6eb18db6e88d9ad211" alt="罕见暴雪预警！多条铁路停运景区闭园" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日10时，中央气象台继续发布暴雪蓝色预警，预计13日至15日中东部雨雪冰冻天气持续，14日至15日迎最强降雪，局地降雪量同期罕见具极端性。受此影响，长三角铁路对部分线路采取临时停运，河南、陕西等多地高速实施临时管控，神农架等多家景区临时闭园。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">732万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E7%BD%95%E8%A7%81%E6%9A%B4%E9%9B%AA%E9%A2%84%E8%AD%A6%EF%BC%81%E5%A4%9A%E6%9D%A1%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90%E6%99%AF%E5%8C%BA%E9%97%AD%E5%9B%AD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">8</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%B8%89%E8%BD%AE%E9%9B%A8%E9%9B%AA%E6%9A%B4%E5%87%BB+%E5%8D%97%E6%96%B9%E6%9A%B4%E9%9B%AA%E5%8F%AF%E8%83%BD%E8%B6%85%E9%A2%84%E6%9C%9F&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">三轮雨雪暴击 南方暴雪可能超预期</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/802351694da7d5e9af47ff233f7c32a1" alt="三轮雨雪暴击 南方暴雪可能超预期" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">13日起南方将迎三轮雨雪无缝衔接，湖北、湖南等多地有大范围暴雪及冻雨，雨雪量或超预期。此前起冷暖空气交锋，超强厄尔尼诺致暖湿气流强盛，给交通带来威胁，湿冷加剧需防寒。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">723万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%B8%89%E8%BD%AE%E9%9B%A8%E9%9B%AA%E6%9A%B4%E5%87%BB+%E5%8D%97%E6%96%B9%E6%9A%B4%E9%9B%AA%E5%8F%AF%E8%83%BD%E8%B6%85%E9%A2%84%E6%9C%9F&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">9</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E6%8F%90%E9%86%92%EF%BC%9A%E8%BF%99%E7%B1%BB%E4%BA%BA%E6%9C%80%E5%A5%BD%E6%BB%B4%E9%85%92%E4%B8%8D%E6%B2%BE&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">专家提醒：这类人最好滴酒不沾</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416" alt="专家提醒：这类人最好滴酒不沾" loading="lazy" onerror="this.style.display='none'">
+                                
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">713万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E6%8F%90%E9%86%92%EF%BC%9A%E8%BF%99%E7%B1%BB%E4%BA%BA%E6%9C%80%E5%A5%BD%E6%BB%B4%E9%85%92%E4%B8%8D%E6%B2%BE&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">10</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B%E7%BB%8F%E6%B5%8E%E8%93%AC%E5%8B%83%E6%96%B0%E5%8A%A8%E8%83%BD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">一组数据看经济蓬勃新动能</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/45d948ee456d9aa4be2bbee70fc3e898" alt="一组数据看经济蓬勃新动能" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">本周，多领域发布最新数据，粮食稳产丰收、外贸稳步提速，汽车出海、海上风电持续领跑，消费、物流活力同步释放。一组数据，见证中国经济的强劲韧性与蓬勃新动能。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">704万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B%E7%BB%8F%E6%B5%8E%E8%93%AC%E5%8B%83%E6%96%B0%E5%8A%A8%E8%83%BD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">11</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A5%A5%E5%A7%94%E4%BC%9A%E5%8E%9F%E7%A7%98%E4%B9%A6%E9%95%BF%E9%AD%8F%E7%BA%AA%E4%B8%AD%E9%80%9D%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">中国奥委会原秘书长魏纪中逝世</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/1994f548525f7388c1146fa7843f23b3" alt="中国奥委会原秘书长魏纪中逝世" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">国际排联终身名誉主席、亚奥理事会终身名誉副主席、中国奥委会原秘书长魏纪中，于2026年12月13日逝世，享年90岁。魏纪中1936年生于上海，1958年进入原国家体委工作，是新中国体育事业重要的亲历者、推动者。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">695万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A5%A5%E5%A7%94%E4%BC%9A%E5%8E%9F%E7%A7%98%E4%B9%A6%E9%95%BF%E9%AD%8F%E7%BA%AA%E4%B8%AD%E9%80%9D%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">12</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E2%80%9C%E5%85%A8%E9%BA%BB%E4%B8%80%E6%AC%A1%E8%AE%B0%E5%BF%86%E5%8A%9B%E9%80%80%E4%B8%89%E5%B9%B4%E2%80%9D%E7%B3%BB%E8%AF%AF%E5%8C%BA&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">“全麻一次记忆力退三年”系误区</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/0e3ae88df4b787c8780a6414fa0b444c" alt="“全麻一次记忆力退三年”系误区" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">针对“全麻一次，记忆力退三年”等说法，专家解读指出，规范操作的全身麻醉不会造成永久性智力下降或长期记忆损伤。单次短时全麻不影响儿童智力，对正常老人也不会直接导致痴呆，盲目拒绝全麻反而有风险。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">685万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E2%80%9C%E5%85%A8%E9%BA%BB%E4%B8%80%E6%AC%A1%E8%AE%B0%E5%BF%86%E5%8A%9B%E9%80%80%E4%B8%89%E5%B9%B4%E2%80%9D%E7%B3%BB%E8%AF%AF%E5%8C%BA&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">13</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E6%B3%A2%E5%8F%B8%E7%99%BB%E8%90%A5%E9%94%80%E9%83%A8%E5%B9%B4%E7%BB%88%E5%A5%96%E8%A6%81%E6%B2%A1%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">波司登营销部年终奖要没了</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/749a7080f1c6fc4e232125af0407ee90" alt="波司登营销部年终奖要没了" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">2026年12月初，谷爱凌因表态陷入舆论争议，波司登随即下架其宣传封面。此前同年10月中旬，波司登官宣王力宏为代言人，但同款高端羽绒服被指造型引争议，销量仅24件。两场“反向代言”不仅暴露波司登高端线价值认同缺口，叠加财报显示主品牌增速降至0.2%，巨额营销费用未换回增量，营销部年终奖悬了。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">676万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E6%B3%A2%E5%8F%B8%E7%99%BB%E8%90%A5%E9%94%80%E9%83%A8%E5%B9%B4%E7%BB%88%E5%A5%96%E8%A6%81%E6%B2%A1%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">14</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%88%9D%E4%B8%AD%E7%94%9F%E4%BD%93%E6%B5%8B%E5%90%8E%E7%A6%BB%E4%B8%96+%E5%A4%9A%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5%E5%A4%84%E7%90%86&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">初中生体测后离世 多部门介入处理</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/8cccff71f242695c5dfd95fffe09f4e8" alt="初中生体测后离世 多部门介入处理" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日，陕西汉中涉事中学副校长及家属回应“初中生体测后离世”事件。此前，13岁学生小超体测1000米跑时出现不适，约24分钟后120赶到，经抢救无效离世。家属质疑校方未有效救援、未使用AED且未设医务室。目前多部门已介入处理。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">665万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%88%9D%E4%B8%AD%E7%94%9F%E4%BD%93%E6%B5%8B%E5%90%8E%E7%A6%BB%E4%B8%96+%E5%A4%9A%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5%E5%A4%84%E7%90%86&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">15</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E5%9B%A4%E5%A4%A7%E9%87%8F%E6%B0%B4%E5%92%8C%E7%8B%97%E7%B2%AE%E5%A4%87%E6%88%98%E9%A3%8E%E9%99%A9&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">英国首相囤大量水和狗粮备战风险</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/93b69ec8082f7e33bc5fe8f3fdd41124" alt="英国首相囤大量水和狗粮备战风险" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">日前，英国首相伯纳姆受访称，为应对网络攻击等威胁，自己已囤积大量瓶装水和狗粮，计划下周公布发展规划及增强国家韧性行动蓝图。被问及未来是否征召年轻人服兵役时，他称无法排除此可能性。此前，英国政府曾建议家庭储备三天物资，军方亦请退伍军人更新信息以备战时。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">656万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E5%9B%A4%E5%A4%A7%E9%87%8F%E6%B0%B4%E5%92%8C%E7%8B%97%E7%B2%AE%E5%A4%87%E6%88%98%E9%A3%8E%E9%99%A9&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">16</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E4%B8%80%E5%85%AC%E5%8F%B8%E6%A3%80%E6%B5%8B%E6%8A%A5%E5%91%8A%E9%80%A0%E5%81%87+3%E4%BA%BA%E8%A2%AB%E5%88%91%E6%8B%98&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">河南一公司检测报告造假 3人被刑拘</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/5a6e0844198998e481c0a3a6581465a5" alt="河南一公司检测报告造假 3人被刑拘" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">目前，河南郑州一检测公司法定代表人樊某某等3人因涉嫌造假被公安机关刑事拘留。此前，督察组专家在该公司直播间暗访发现，对方宣称无需提供样品即可出具检测报告。在未提供样品的情况下，督察组不到12小时便收到盖有专用章的检验报告，随后查出该公司电脑内大量涉嫌造假的文档。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">647万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E4%B8%80%E5%85%AC%E5%8F%B8%E6%A3%80%E6%B5%8B%E6%8A%A5%E5%91%8A%E9%80%A0%E5%81%87+3%E4%BA%BA%E8%A2%AB%E5%88%91%E6%8B%98&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">17</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E2%80%9C%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9B%B4%E6%94%BB%E4%B8%AD%E4%BD%BF%E9%A6%86%E8%B4%A6%E5%8F%B7+%E4%BD%9C%E6%AD%BB%EF%BC%81%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">“日本右翼围攻中使馆账号 作死！”</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/78d067a1c1600e6028aeb535d7054043" alt="“日本右翼围攻中使馆账号 作死！”" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日，中国驻日使馆发帖纪念南京大屠杀死难者遭日本右翼规模围攻。此前，使馆发布国家公祭日帖文，日本右翼散布否认大屠杀等谣言并发起定向围攻。媒体评论指出，右翼的集体围攻反而促使海外网民查证真相，替历史铁证做了宣传。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">637万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E2%80%9C%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9B%B4%E6%94%BB%E4%B8%AD%E4%BD%BF%E9%A6%86%E8%B4%A6%E5%8F%B7+%E4%BD%9C%E6%AD%BB%EF%BC%81%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">18</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">坐飞机带充电宝要求再升级</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/3ebbdf56ad9ba5d9794759819daaf67f" alt="坐飞机带充电宝要求再升级" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月11日，中国民航局运输司公布《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》。除了只能携带不能托运、额定能量不超过100Wh这些与中国民航局2014年充电宝旧规相同的要求，中国民航局拟规定所有旅客携带境内购买的充电宝均须符合新国标。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">627万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">19</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E6%B3%B0%E5%B1%B1%E5%B4%82%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA%E5%8F%91%E5%B8%83%E9%80%9A%E7%9F%A5&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">泰山崂山风景区发布通知</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/b3ee312256d80b0ebe3399c9522584a0" alt="泰山崂山风景区发布通知" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日，泰山景区管委会、崂山风景区发布游览通知。12日至13日泰山迎今冬首场大雪，崂山12日夜间发布道路结冰预警。经连夜除雪，泰山多条线路正常开放，桃花峪至岱顶徒步道暂缓开放。因道路湿滑及索道检修，崂山巨峰游览区自13日中午12时起停止入园。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">618万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E6%B3%B0%E5%B1%B1%E5%B4%82%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA%E5%8F%91%E5%B8%83%E9%80%9A%E7%9F%A5&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">20</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%AE%98%E7%BD%91%E6%92%A4%E4%B8%8B%E4%B8%A4%E5%90%8D%E9%99%A2%E5%A3%AB%E7%AE%80%E5%8E%86&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">中国科学院官网撤下两名院士简历</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/3e3358951f2bc5b700c65510db4adcbd" alt="中国科学院官网撤下两名院士简历" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">截至2026年12月12日，中国科学院官网“全体院士名单”中已查询不到陈学思、徐红星两名院士，其个人信息疑似已被撤下。此前，徐红星于11月28日前后卸任河南省科学院院长一职。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">609万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%AE%98%E7%BD%91%E6%92%A4%E4%B8%8B%E4%B8%A4%E5%90%8D%E9%99%A2%E5%A3%AB%E7%AE%80%E5%8E%86&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">21</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%93%88%E5%B0%94%E6%BB%A8%E7%BD%91%E7%BA%A2%E5%A4%A7%E9%9B%AA%E4%BA%BA%E5%9F%BA%E6%9C%AC%E5%BB%BA%E6%88%90&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">哈尔滨网红大雪人基本建成</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/054169d845e18c751171cbefef9bdfaf" alt="哈尔滨网红大雪人基本建成" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">哈尔滨网红大雪人已基本建成。12月13日，记者在哈尔滨音乐长廊看到网红大雪人已基本建成。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">599万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%93%88%E5%B0%94%E6%BB%A8%E7%BD%91%E7%BA%A2%E5%A4%A7%E9%9B%AA%E4%BA%BA%E5%9F%BA%E6%9C%AC%E5%BB%BA%E6%88%90&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">22</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%A8%E5%A4%B4%E5%A7%90%E2%80%9D%E5%86%8D%E5%8D%96%E8%8B%B1%E4%BC%9F%E8%BE%BE&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">“木头姐”再卖英伟达</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/42f084e90acc2c23f7664b3187b2b383" alt="“木头姐”再卖英伟达" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">在英伟达股价较10月高点几近“腰斩”之际，“木头姐”凯茜·伍德并未选择抄底，而是连续减持。最新数据显示，其旗下方舟投资在12月8日和12月9日两天合计卖出5.25万股英伟达股票，合计套现近700万美元。尽管英伟达股价连续走低，散户投资者却对其大举抄底。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">589万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%A8%E5%A4%B4%E5%A7%90%E2%80%9D%E5%86%8D%E5%8D%96%E8%8B%B1%E4%BC%9F%E8%BE%BE&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">23</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E5%B0%8F%E6%9C%8B%E5%8F%8B%E7%94%B5%E8%AF%9D%E6%89%8B%E8%A1%A8%E6%83%8A%E8%89%B3&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">甲亢哥被小朋友电话手表惊艳</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/935763dae2385149872a48ccea263c12" alt="甲亢哥被小朋友电话手表惊艳" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月12日，海外网红甲亢哥Speed和上前求合影的小朋友互动，被可以拍照的东莞智造小天才电话手表惊艳直呼：你的手表可以拍照？</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">580万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E5%B0%8F%E6%9C%8B%E5%8F%8B%E7%94%B5%E8%AF%9D%E6%89%8B%E8%A1%A8%E6%83%8A%E8%89%B3&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">24</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E6%B8%B8%E5%AE%A2%E5%86%92%E9%9B%AA%E7%88%AC%E8%80%81%E5%90%9B%E5%B1%B1%E5%86%B0%E7%BE%8E%E5%BC%8F%E8%B6%8A%E5%96%9D%E5%86%B0%E8%B6%8A%E5%A4%9A&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">游客冒雪爬老君山冰美式越喝冰越多</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/afd456f51b02455affc97db24779258b" alt="游客冒雪爬老君山冰美式越喝冰越多" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日，河南多地迎来降雪，老君山等景区雪景吸引游客打卡。有武汉游客表示上山带的冰美式越喝冰越多，矿泉水也结冰，感到十分奇妙。目前老君山及栾川竹海野生动物园正常开放但部分项目关闭，驻马店老乐山景区受恶劣天气影响已自12日起暂停开放。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">571万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E6%B8%B8%E5%AE%A2%E5%86%92%E9%9B%AA%E7%88%AC%E8%80%81%E5%90%9B%E5%B1%B1%E5%86%B0%E7%BE%8E%E5%BC%8F%E8%B6%8A%E5%96%9D%E5%86%B0%E8%B6%8A%E5%A4%9A&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">25</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%B8%89%E5%B3%A1%E4%B9%8B%E5%B7%85%E9%9B%AA%E5%90%8E%E7%9B%B4%E6%8B%8D%E5%A4%AA%E7%BE%8E%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">三峡之巅雪后直拍太美了</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/489fc79e698f5cc7e3be42ae44491faf" alt="三峡之巅雪后直拍太美了" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">近日，重庆奉节高海拔山区迎来降雪，三峡之巅换上冬日银装。覆雪峰峦与碧绿江水相映，尽显雄奇秀美的独特气韵。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">561万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%B8%89%E5%B3%A1%E4%B9%8B%E5%B7%85%E9%9B%AA%E5%90%8E%E7%9B%B4%E6%8B%8D%E5%A4%AA%E7%BE%8E%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">26</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%9B%9E%E6%94%B6%E5%BA%9F%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E8%AD%A6%E6%83%95%E9%B9%A6%E9%B9%89%E7%83%AD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">回收废鹅毛自制羽绒服 警惕鹦鹉热</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/90dcab8d71416f570b78f94466bd8d42" alt="回收废鹅毛自制羽绒服 警惕鹦鹉热" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">近日，“女子买2斤废弃鹅毛自制羽绒服”话题登社交平台热搜。此前，湖北十堰周女士收集废弃鹅毛，花一年时间清洗挑绒制成羽绒服。医生提醒，禽类羽毛可能携带“鹦鹉热”衣原体，家庭环境难完成规范消杀，处理扬尘时病原体易被吸入引发感染，切勿盲目模仿。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">550万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%9B%9E%E6%94%B6%E5%BA%9F%E9%B9%85%E6%AF%9B%E8%87%AA%E5%88%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E8%AD%A6%E6%83%95%E9%B9%A6%E9%B9%89%E7%83%AD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">27</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E8%90%A8%E5%B0%94%E9%A9%AC%E7%89%B9%E5%AF%BC%E5%BC%B9%E5%B7%B2%E6%8A%95%E5%85%A5%E6%88%98%E6%96%97%E5%80%BC%E7%8F%AD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">普京：萨尔马特导弹已投入战斗值班</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/cce821786ca69af915bb46a9cc32a47f" alt="普京：萨尔马特导弹已投入战斗值班" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">当地时间13日播出的电视节目中，俄罗斯总统普京表示，最新型战略导弹系统“萨尔马特”已投入战斗值班。普京称，大约两个月前俄方已完成任务将其投入战备，并强调俄罗斯准备抵御欧洲可能的军事攻击。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">542万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E8%90%A8%E5%B0%94%E9%A9%AC%E7%89%B9%E5%AF%BC%E5%BC%B9%E5%B7%B2%E6%8A%95%E5%85%A5%E6%88%98%E6%96%97%E5%80%BC%E7%8F%AD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">28</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%94%90%E5%B1%B1%E4%B8%80%E6%B1%9F%E8%B1%9A%E6%90%81%E6%B5%85%E5%A4%9A%E4%BA%BA%E6%8A%AC%E5%9B%9E%E5%A4%A7%E6%B5%B7&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">唐山一江豚搁浅多人抬回大海</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416" alt="唐山一江豚搁浅多人抬回大海" loading="lazy" onerror="this.style.display='none'">
+                                
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">533万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%94%90%E5%B1%B1%E4%B8%80%E6%B1%9F%E8%B1%9A%E6%90%81%E6%B5%85%E5%A4%9A%E4%BA%BA%E6%8A%AC%E5%9B%9E%E5%A4%A7%E6%B5%B7&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">29</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E7%94%B5%E5%8A%A8%E9%A3%9E%E6%9C%BA%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E6%9D%A5%E4%B8%B4&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">电动飞机的时代或将来临</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/72140ab3fac7f5bd2ae3af18984226f7" alt="电动飞机的时代或将来临" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">在本届航展的中国商飞展台上，一款纯电动飞机CE-25A的模型吸引了大量观展者的目光。业内称新能源趋势不可阻挡，中国正借产业链优势探索航空业变革，未来运营成本有望大降，但适航标准仍在探索中。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">522万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E7%94%B5%E5%8A%A8%E9%A3%9E%E6%9C%BA%E7%9A%84%E6%97%B6%E4%BB%A3%E6%88%96%E5%B0%86%E6%9D%A5%E4%B8%B4&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">30</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9F%E6%9D%8E%E5%9C%A8%E9%95%95%E9%95%BF%E5%A5%B3%E5%85%A5%E8%81%8C%E8%B0%B7%E6%AD%8C&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">三星李在镕长女入职谷歌</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/7d199fe3c76ac211d6db3a0b52307e4a" alt="三星李在镕长女入职谷歌" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月12日，据韩媒报道，三星电子会长李在镕的长女李元珠已入职美国谷歌硅谷总部，担任数据科学家。李元珠今年从芝加哥大学毕业，主修数据科学，就读期间曾在美国高通公司实习。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">513万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9F%E6%9D%8E%E5%9C%A8%E9%95%95%E9%95%BF%E5%A5%B3%E5%85%A5%E8%81%8C%E8%B0%B7%E6%AD%8C&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">31</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9C%A8%E9%81%87%E9%9A%BE%E5%90%8C%E8%83%9E%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%A4%96%E7%97%9B%E5%93%AD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">女大学生在遇难同胞纪念馆外痛哭</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/1473c712cde195c88a024629606e32bb" alt="女大学生在遇难同胞纪念馆外痛哭" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日，一名合肥女大学生虽未预约上，仍在南京大屠杀遇难同胞纪念馆外痛哭。她表示每个人都应牢记历史，感恩先辈牺牲带来的和平美好生活。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">504万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9C%A8%E9%81%87%E9%9A%BE%E5%90%8C%E8%83%9E%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%A4%96%E7%97%9B%E5%93%AD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">32</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E8%A7%81%E4%B9%89%E5%8B%87%E4%B8%BA%E5%90%8E%E7%A6%BB%E4%B8%96+%E5%AE%B6%E5%B1%9E%E8%83%BD%E5%90%A6%E8%A6%81%E6%B1%82%E8%A1%A5%E5%81%BF&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">见义勇为后离世 家属能否要求补偿</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/06eabee2e3c3dbf6b175ad285b75d1dd" alt="见义勇为后离世 家属能否要求补偿" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">日前，法院审理村民邢某追小偷离世案，判令受益人王某支付经济补偿3万元。此前，邢某为帮邻居王某追小偷不幸离世，家属诉请赔偿5万元。法官解读称，见义勇为不以救助成功为前提，无侵权人时受益人“应当”给予适当补偿。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">494万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E8%A7%81%E4%B9%89%E5%8B%87%E4%B8%BA%E5%90%8E%E7%A6%BB%E4%B8%96+%E5%AE%B6%E5%B1%9E%E8%83%BD%E5%90%A6%E8%A6%81%E6%B1%82%E8%A1%A5%E5%81%BF&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">33</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%90%AC%E5%88%B0%E9%9E%AD%E7%82%AE%E5%93%8D%E6%9C%AC%E8%83%BD%E8%B9%B2%E4%B8%8B&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">甲亢哥听到鞭炮响本能蹲下</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/8dbc3361a5a5a6290468e3777761addb" alt="甲亢哥听到鞭炮响本能蹲下" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月12日，“甲亢哥”在贵州安顺高荡村参加中式婚礼帮忙挑彩礼时，听到鞭炮声本能蹲下，当地人安抚解释结婚可放鞭炮。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">483万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%90%AC%E5%88%B0%E9%9E%AD%E7%82%AE%E5%93%8D%E6%9C%AC%E8%83%BD%E8%B9%B2%E4%B8%8B&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">34</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E9%B1%BC%E6%B2%B9%E4%BB%B7%E6%A0%BC%E9%9B%86%E4%BD%93%E4%B8%8A%E6%B6%A8+%E7%83%AD%E9%97%A8%E5%8D%95%E5%93%81%E6%B6%A8%E8%BF%91%E5%85%AB%E6%88%90&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">鱼油价格集体上涨 热门单品涨近八成</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/76bf85c66ed13cec967464a249593a0a" alt="鱼油价格集体上涨 热门单品涨近八成" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">近日，记者走访发现，长沙部分药店进口鱼油断货。山姆及多个海外鱼油品牌近期集体涨价，山姆一款鱼油单瓶涨幅高达78%。此前，受秘鲁渔场政策收紧及厄尔尼诺现象影响，鱼油原料供应收缩导致成本大幅上涨，自9月起多个品牌已陆续调价。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">475万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E9%B1%BC%E6%B2%B9%E4%BB%B7%E6%A0%BC%E9%9B%86%E4%BD%93%E4%B8%8A%E6%B6%A8+%E7%83%AD%E9%97%A8%E5%8D%95%E5%93%81%E6%B6%A8%E8%BF%91%E5%85%AB%E6%88%90&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">35</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%9B%BD%E7%BE%BD%E5%9C%A3%E5%9D%9B%E7%BB%84%E5%90%88%E9%80%86%E8%BD%AC%E6%88%98%E8%83%9C%E6%97%A5%E6%9C%AC%E9%98%9F%E5%A4%BA%E5%86%A0&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">国羽圣坛组合逆转战胜日本队夺冠</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/86d498796b0abcc91db34c722620b137" alt="国羽圣坛组合逆转战胜日本队夺冠" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日，在2026世界羽联巡回赛总决赛女双决赛中，中国组合刘圣书/谭宁以2:1战胜日本组合福岛由纪/松本麻佑，夺得冠军。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">466万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%9B%BD%E7%BE%BD%E5%9C%A3%E5%9D%9B%E7%BB%84%E5%90%88%E9%80%86%E8%BD%AC%E6%88%98%E8%83%9C%E6%97%A5%E6%9C%AC%E9%98%9F%E5%A4%BA%E5%86%A0&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">36</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">医保不再为价高药多付费</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/114f2ccd89f405a3ba698fcd019b340b" alt="医保不再为价高药多付费" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">近日，国家医保局明确用5年实现集采药医保支付标准落地。核心为‌同通用名同标准支付‌，实行‌定额报销‌，不再为‌高价药‌多付费，超基准线由个人承担。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">457万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">37</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8D%95%E6%9D%BF%E6%BB%91%E9%9B%AA%E8%BF%8E%E6%9D%A5%E2%80%9C%E5%A4%A9%E6%89%8D%E5%B0%91%E5%A5%B3%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">中国单板滑雪迎来“天才少女”</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/46f7effcc003650b22f3ecac22a23aea" alt="中国单板滑雪迎来“天才少女”" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月11日，在崇礼云顶滑雪公园举行的单板滑雪U型场地技巧世界杯女子组比赛中，15岁中国小将周苡竹以91.25分夺得冠军，领先第二名17.75分。此前，她2岁接触滑雪，5岁开始专业训练，去年曾以替补身份在雪盟赛事中夺冠。目前，其职业生涯刚起步，未来目标直指冬奥会。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">447万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8D%95%E6%9D%BF%E6%BB%91%E9%9B%AA%E8%BF%8E%E6%9D%A5%E2%80%9C%E5%A4%A9%E6%89%8D%E5%B0%91%E5%A5%B3%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">38</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E6%96%B0%E6%94%BF%E5%BA%9C%E5%88%9A%E6%88%90%E7%AB%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%B1%E9%97%B9%E8%B5%B7%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">新政府刚成立以色列就闹起来了</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/f28d0db417d10a3d464f5dd4683089ac" alt="新政府刚成立以色列就闹起来了" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">13日凌晨2时30分左右，以色列阿亚隆高速公路重新通车。此前10日晚以色列新政府成立，12日晚支持和反对新政府的两派在特拉维夫举行集会打擂台。随后，反对新政府的抗议演变为暴力骚乱，致5名警察受伤。警方用高压水炮驱散抗议者并逮捕30人。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">437万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E6%96%B0%E6%94%BF%E5%BA%9C%E5%88%9A%E6%88%90%E7%AB%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%B1%E9%97%B9%E8%B5%B7%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">39</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E4%B8%80%E5%91%A8%E5%86%85%E4%B8%A4%E6%AC%A1%E5%8F%91%E6%96%87%E5%9B%9E%E9%A1%BE%E4%BA%BA%E7%94%9F&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">于东来一周内两次发文回顾人生</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/6af8e73657fd3c67e36aaa241db1c614" alt="于东来一周内两次发文回顾人生" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日上午，胖东来创始人于东来发文回顾近30年岁月，称其像有趣且有意义的游戏。他表示，面对人们因传统认知拼命怀疑和攻击，自己仍拼命思考如何让他们懂得生命的快乐和文明的美好。这是他一周内第二次发文回顾自己的人生。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">428万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E4%B8%80%E5%91%A8%E5%86%85%E4%B8%A4%E6%AC%A1%E5%8F%91%E6%96%87%E5%9B%9E%E9%A1%BE%E4%BA%BA%E7%94%9F&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">40</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E7%94%98%E8%82%83%E5%8F%91%E5%B8%83%E6%9A%B4%E9%9B%AA%E8%93%9D%E8%89%B2%E9%A2%84%E8%AD%A6&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">甘肃发布暴雪蓝色预警</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/00f3fa781a278f34ba7e1dbe695616ec" alt="甘肃发布暴雪蓝色预警" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日16时13分，甘肃省气象台发布暴雪蓝色预警。预计13日20时至15日14时，平凉大部、庆阳大部等地有大雪，其中平凉东部及庆阳南部将现暴雪。官方提示各相关部门做好防雪灾和防冻害应急工作，公众需减少不必要的户外活动。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">418万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E7%94%98%E8%82%83%E5%8F%91%E5%B8%83%E6%9A%B4%E9%9B%AA%E8%93%9D%E8%89%B2%E9%A2%84%E8%AD%A6&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">41</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E5%A4%A9%E6%B0%94%E6%9D%A5%E8%A2%AD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">大范围雨雪冰冻天气来袭</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/be02dcaa6ba06aef6fd5390e17175570" alt="大范围雨雪冰冻天气来袭" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">13日至15日，中东部仍有大范围雨雪冰冻天气，雪线将继续南压，可至湖南中部至贵州东部，局地降雪量同期罕见，具有一定极端性。同时，大部地区气温持续走低，南北方气温将大面积创新低，河南、湖北、陕西气温将接近或跌破历史极值，需加强保暖措施。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">409万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E5%A4%A9%E6%B0%94%E6%9D%A5%E8%A2%AD&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">42</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E9%99%88%E9%9B%A8%E8%8F%B2%E5%9B%9E%E5%BA%94%E6%94%B6%E8%8E%B7%E4%BA%9A%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">陈雨菲回应收获亚军</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/184ffef3cfafa9718b665dd2b81a78f6" alt="陈雨菲回应收获亚军" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">2026年世界羽联年终总决赛女单决赛，陈雨菲0-2负于王祉怡获亚军。赛后陈雨菲回应称，能进决赛是对自己的肯定，首局双方表现出色，但第二局自身出现较大问题导致失利，称赞王祉怡夺冠实至名归。她表示将先调整几天，再备战明年比赛。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">398万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E9%99%88%E9%9B%A8%E8%8F%B2%E5%9B%9E%E5%BA%94%E6%94%B6%E8%8E%B7%E4%BA%9A%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">43</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=OpenAI%E8%AF%81%E6%98%8E%E6%89%A9%E5%B1%95%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3+%E4%BB%85%E4%B8%80%E7%99%BE%E5%A4%9A%E9%A1%B5&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">OpenAI证明扩展黎曼猜想 仅一百多页</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/c5a519beefa57efd28dbdf88a825ded2" alt="OpenAI证明扩展黎曼猜想 仅一百多页" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">OpenAI半夜新发了一堆数学成果，其中包括扩展黎曼猜想的证明（涵盖经典及广义黎曼猜想），同步发了145页论文和20万行lean代码，和claude的证明走了不同路线，人类苦苦研究了167年的黎曼猜想，被AI一题多解了。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">386万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=OpenAI%E8%AF%81%E6%98%8E%E6%89%A9%E5%B1%95%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3+%E4%BB%85%E4%B8%80%E7%99%BE%E5%A4%9A%E9%A1%B5&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">44</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=86%E5%B2%81%E7%9A%84%E8%80%81%E7%82%AE%E5%85%B5%E5%88%98%E5%AD%90%E7%90%A8%E5%88%B0%E5%9C%BA%E9%80%81%E8%A1%8C&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">86岁的老炮兵刘子琨到场送行</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416" alt="86岁的老炮兵刘子琨到场送行" loading="lazy" onerror="this.style.display='none'">
+                                
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">380万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=86%E5%B2%81%E7%9A%84%E8%80%81%E7%82%AE%E5%85%B5%E5%88%98%E5%AD%90%E7%90%A8%E5%88%B0%E5%9C%BA%E9%80%81%E8%A1%8C&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">45</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%AF%B9%E8%9B%AE%E6%A8%AA%E9%9C%B8%E5%BA%A7%E8%80%85%E5%B0%B1%E8%AF%A5%E9%9C%B8%E6%B0%94%E5%87%BA%E5%87%BB&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">人民日报：对蛮横霸座者就该霸气出击</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/04a4b304a7122b244f4ec7b0f2eb42ab" alt="人民日报：对蛮横霸座者就该霸气出击" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月10日，西安铁路公安处通报称，女子马某某在列车上霸座且拒不让出，已被处以行政拘留。此前，马某某霸占陈女士座位不听劝阻，还怒吼“我养了128个人”，列车员劝导无果后只能为陈女士调换座位。评论指出，对蛮横霸座者法律就该霸气出击，依法严惩以维护社会正气。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">367万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%AF%B9%E8%9B%AE%E6%A8%AA%E9%9C%B8%E5%BA%A7%E8%80%85%E5%B0%B1%E8%AF%A5%E9%9C%B8%E6%B0%94%E5%87%BA%E5%87%BB&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">46</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%ACAI%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7%E6%8A%B9%E9%99%A4%E5%8D%97%E4%BA%AC%E9%81%87%E9%9A%BE%E4%BA%BA%E6%95%B0&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">日本AI教学工具抹除南京遇难人数</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/a6ee41be675712fb5053fbfdeb9a2e3e" alt="日本AI教学工具抹除南京遇难人数" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日，日本政务AI系统“源内”被曝其教学应用抹除南京大屠杀历史。此前日本政府将“源内”开源。谭主测试其生成的60份教案发现，0次提及“30万以上遇难者”等词汇，并以“南京事件”指代南京大屠杀。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">360万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%ACAI%E6%95%99%E5%AD%A6%E5%B7%A5%E5%85%B7%E6%8A%B9%E9%99%A4%E5%8D%97%E4%BA%AC%E9%81%87%E9%9A%BE%E4%BA%BA%E6%95%B0&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">47</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E9%A9%AC%E5%BA%93%E6%96%AF%E5%9B%A2%E9%98%9F%E6%88%90%E5%91%98%E9%87%8D%E5%9B%9E%E5%8D%97%E4%BA%AC%E5%8F%82%E5%8A%A0%E5%85%AC%E7%A5%AD%E4%BB%AA%E5%BC%8F&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">马库斯团队成员重回南京参加公祭仪式</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/5f1a77c2ab9b815e4c0c18d634060f4c" alt="马库斯团队成员重回南京参加公祭仪式" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日，马库斯团队的白士杰、钟灏松赴南京参加第十三个国家公祭日活动，携带两本从日本新搜集到的历史相册。相册记录了大量侵华日军的残暴行径。团队表示，持续收集史料是希望让世界看到真相，在国际宣传中能有更多内容支撑。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">349万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E9%A9%AC%E5%BA%93%E6%96%AF%E5%9B%A2%E9%98%9F%E6%88%90%E5%91%98%E9%87%8D%E5%9B%9E%E5%8D%97%E4%BA%AC%E5%8F%82%E5%8A%A0%E5%85%AC%E7%A5%AD%E4%BB%AA%E5%BC%8F&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">48</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%87%B4%E7%8C%AE%E8%8A%B1%E5%9C%88&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">国家公祭日李家超致献花圈</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/eb259fd6f748784592349d01edc3d303" alt="国家公祭日李家超致献花圈" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">12月13日，南京大屠杀死难者国家公祭日，香港特区政府于政府总部举行“南京大屠杀死难者国家公祭日”纪念仪式，深切悼念南京大屠杀死难者以及日本侵华战争期间惨遭杀戮的死难同胞。李家超敬献花圈，行鞠躬礼。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">342万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%87%B4%E7%8C%AE%E8%8A%B1%E5%9C%88&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">49</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E9%A2%84%E5%94%AE%E7%A5%A8%E6%88%BF%E5%B7%B2%E7%AA%81%E7%A0%B42.08%E4%BA%BF&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">《复联5》预售票房已突破2.08亿</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/e97105440e337956935178fba91e1111" alt="《复联5》预售票房已突破2.08亿" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">漫威粉期待已久的《复仇者联盟5》，上映脚步越来越近。据灯塔专业版数据，截至12月13日10点40分，影片预售票房已经突破2.08亿，直接刷新进口影片国内首日预售纪录，影迷的热情肉眼可见。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">333万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E9%A2%84%E5%94%AE%E7%A5%A8%E6%88%BF%E5%B7%B2%E7%AA%81%E7%A0%B42.08%E4%BA%BF&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">50</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=AI%E7%94%A8%E4%B9%85%E4%BA%86%E4%BC%9A%E6%80%8E%E6%A0%B7%EF%BC%9F%E6%95%B0%E5%AD%A6%E5%AE%B6%E9%99%B6%E5%93%B2%E8%BD%A9%E8%AD%A6%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">AI用久了会怎样？数学家陶哲轩警告</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/f3a6215099ea3cc9ae7a596c0eb2cf5d" alt="AI用久了会怎样？数学家陶哲轩警告" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">北京时间12月13日，华人数学家陶哲轩在世界科学节访谈中警告，使用AI或致人类技能退化。他指出，程序员依赖AI生成代码及学生过早用AI解题，均会削弱独立能力。此前，AI公司Anthropic今年1月实验也显示，用AI辅助学习的工程师测试成绩低于独立编程组。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">321万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=AI%E7%94%A8%E4%B9%85%E4%BA%86%E4%BC%9A%E6%80%8E%E6%A0%B7%EF%BC%9F%E6%95%B0%E5%AD%A6%E5%AE%B6%E9%99%B6%E5%93%B2%E8%BD%A9%E8%AD%A6%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">51</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.baidu.com/s?wd=%E5%87%A4%E5%87%B0%E7%BB%84%E5%90%88%E5%A4%BA%E7%BE%BD%E8%81%94%E5%B7%A1%E5%9B%9E%E8%B5%9B%E6%80%BB%E5%86%B3%E8%B5%9B%E6%B7%B7%E5%8F%8C%E5%86%A0%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">凤凰组合夺羽联巡回赛总决赛混双冠军</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://fyb-2.cdn.bcebos.com/hotboard_image/074ab3d7b97ce59434608c70073149d9" alt="凤凰组合夺羽联巡回赛总决赛混双冠军" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">北京时间12月13日，在世界羽联年终总决赛混双决赛中，中国组合冯彦哲/黄东萍以2比0战胜法国组合吉凯尔/德尔吕，夺得混双冠军。</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">314万</span>
+                                <a class="card-link" href="https://www.baidu.com/s?wd=%E5%87%A4%E5%87%B0%E7%BB%84%E5%90%88%E5%A4%BA%E7%BE%BD%E8%81%94%E5%B7%A1%E5%9B%9E%E8%B5%9B%E6%80%BB%E5%86%B3%E8%B5%9B%E6%B7%B7%E5%8F%8C%E5%86%A0%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+                <div class="tab-panel " id="tab-douyin">
+                    <div class="card-grid">
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank top1">1</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A" target="_blank" rel="noopener">习近平赴美国出席G20峰会</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p3-sign.douyinpic.com/tos-cn-p-0015/oUGGehUQIgNBQmLAWbjAABAegzZ7CFBPeQB16P~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=CDlmAlb1knsE2A%2B0YyAluYF3%2Bds%3D&from=3218412987" alt="习近平赴美国出席G20峰会" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">1184.0万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank top2">2</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E6%9A%B4%E9%9B%AA%E5%A4%A9%E6%B0%94" target="_blank" rel="noopener">南方多地将迎暴雪天气</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o4I0eWLBJCIp8A7k3YQAwFEBYQDJ4PHkJfsfyE~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=dwEUihFKuYo0dynCNRPBMbjNybY%3D&from=3218412987" alt="南方多地将迎暴雪天气" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">1176.8万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E6%9A%B4%E9%9B%AA%E5%A4%A9%E6%B0%94" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank top3">3</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/G20%E5%B3%B0%E4%BC%9A%E5%9C%A8%E5%8D%B3%EF%BC%8C%E4%B8%96%E7%95%8C%E6%9C%9F%E5%BE%85%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3" target="_blank" rel="noopener">G20峰会在即，世界期待中国声音</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oss95HEocjxlg6DeASXhKEgQDfAZFAFKMBMrRQ~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=yK2XieNxPKYz%2FKPYzrl9osar32U%3D&from=3218412987" alt="G20峰会在即，世界期待中国声音" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">1156.4万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/G20%E5%B3%B0%E4%BC%9A%E5%9C%A8%E5%8D%B3%EF%BC%8C%E4%B8%96%E7%95%8C%E6%9C%9F%E5%BE%85%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">4</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%9B%98%E7%82%B9%E8%88%AA%E5%B1%95%E5%A4%9A%E5%9B%BD%E9%A3%9E%E8%A1%8C%E9%98%9F%E5%90%8D%E5%9C%BA%E9%9D%A2" target="_blank" rel="noopener">盘点航展多国飞行队名场面</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMxnRBemrIEHwFJaBjFEwuDFAGA9XK3QQIf0op~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=RueAwPxTz434foEM9eB4RDjKJWo%3D&from=3218412987" alt="盘点航展多国飞行队名场面" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">1110.0万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%9B%98%E7%82%B9%E8%88%AA%E5%B1%95%E5%A4%9A%E5%9B%BD%E9%A3%9E%E8%A1%8C%E9%98%9F%E5%90%8D%E5%9C%BA%E9%9D%A2" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">5</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E5%8A%A0%E5%BF%AB%E6%8E%A8%E8%BF%9B%E2%80%9C%E5%85%AD%E5%BC%A0%E7%BD%91%E2%80%9D%E8%A7%84%E5%88%92%E5%BB%BA%E8%AE%BE" target="_blank" rel="noopener">加快推进“六张网”规划建设</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p3-sign.douyinpic.com/tos-cn-p-0015/o0DfaLGL7BBqaQgXHeIQFkCAHEOAJHVKPWe22Q~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=kpsqHah3Z2UmFHtXm5MTWCmz%2BtQ%3D&from=3218412987" alt="加快推进“六张网”规划建设" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">920.7万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E5%8A%A0%E5%BF%AB%E6%8E%A8%E8%BF%9B%E2%80%9C%E5%85%AD%E5%BC%A0%E7%BD%91%E2%80%9D%E8%A7%84%E5%88%92%E5%BB%BA%E8%AE%BE" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">6</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E9%AA%91%E5%A3%AB106%3A116%E4%B8%8D%E6%95%8C%E5%8B%87%E5%A3%AB" target="_blank" rel="noopener">骑士106:116不敌勇士</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/4f6b2164b1c14d4482bfcb72e3127dbc~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=4X2QjLVCnRh0DWgl3MgXTbfSoIU%3D&from=3218412987" alt="骑士106:116不敌勇士" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">918.5万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E9%AA%91%E5%A3%AB106%3A116%E4%B8%8D%E6%95%8C%E5%8B%87%E5%A3%AB" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">7</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E4%B8%87%E8%83%BD%E7%BE%8E%E8%90%8C%E5%9B%B4%E5%B7%BE%E7%B3%BB%E6%B3%95" target="_blank" rel="noopener">万能美萌围巾系法</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oo4rInEDLLfER48DlrUyAz6QfiFPP9AGUlB87w~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=bOK9g8UcqwFYtvHS%2BuSIt6Yr%2Fcg%3D&from=3218412987" alt="万能美萌围巾系法" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">912.5万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E4%B8%87%E8%83%BD%E7%BE%8E%E8%90%8C%E5%9B%B4%E5%B7%BE%E7%B3%BB%E6%B3%95" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">8</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%A9%BF%E4%BA%86%E5%92%8C%E7%A9%BF%E6%90%AD%E6%98%AF%E4%B8%A4%E5%9B%9E%E4%BA%8B" target="_blank" rel="noopener">穿了和穿搭是两回事</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUPH9IAXVzHdzXUBgMBILiaE1YVu9aRPxsxAi~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=QbEeqYCPWyoslv8qn3EzsKBR7Xo%3D&from=3218412987" alt="穿了和穿搭是两回事" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">911.7万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%A9%BF%E4%BA%86%E5%92%8C%E7%A9%BF%E6%90%AD%E6%98%AF%E4%B8%A4%E5%9B%9E%E4%BA%8B" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">9</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%AD%BB%E9%9A%BE%E8%80%85%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5" target="_blank" rel="noopener">南京大屠杀死难者国家公祭日</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p3-sign.douyinpic.com/tos-cn-p-0015/o0QDrHGqoC9dABgF5qTAuawAE0NQdseQDgfF91~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=Ni4086VOxlcNjiS89Mr8HU4QoIA%3D&from=3218412987" alt="南京大屠杀死难者国家公祭日" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">908.4万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%AD%BB%E9%9A%BE%E8%80%85%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">10</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E4%BC%A4%E6%84%88%E5%A4%8D%E5%87%BA" target="_blank" rel="noopener">杨瀚森伤愈复出</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015/o0stA5fDCQlb9grAAF9SQHvheBaAvEVTFKduQg~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=5HWo6kll7qancJcBz5ORxXCtfcY%3D&from=3218412987" alt="杨瀚森伤愈复出" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">905.0万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E4%BC%A4%E6%84%88%E5%A4%8D%E5%87%BA" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">11</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/UFC335%E6%B4%9B%E4%BD%A9%E6%96%AF58%E7%A7%92KO%E5%A5%A5%E5%88%A9%E7%BB%B4%E6%8B%89" target="_blank" rel="noopener">UFC335洛佩斯58秒KO奥利维拉</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015/ooozgYgYMe4EuxJNJYJeHssg0fvDftAe0jIlxA~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=BnEEU2BOTof66pvOzEh229hSUXQ%3D&from=3218412987" alt="UFC335洛佩斯58秒KO奥利维拉" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">899.1万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/UFC335%E6%B4%9B%E4%BD%A9%E6%96%AF58%E7%A7%92KO%E5%A5%A5%E5%88%A9%E7%BB%B4%E6%8B%89" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">12</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%8E%8B%E7%A5%89%E6%80%A1%E5%A5%B3%E5%8D%95%E5%A4%BA%E5%86%A0" target="_blank" rel="noopener">王祉怡女单夺冠</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015/okjyAPxi4yBNIZy8KaFDwuuM9lAbiIQvN3IPA~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=Qsz98jp2XAoxZgymqZQPIW4tj0o%3D&from=3218412987" alt="王祉怡女单夺冠" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">891.1万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%8E%8B%E7%A5%89%E6%80%A1%E5%A5%B3%E5%8D%95%E5%A4%BA%E5%86%A0" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">13</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E%E8%8E%B7%E6%80%BB%E5%86%B3%E8%B5%9B%E6%B7%B7%E5%8F%8C%E5%86%A0%E5%86%9B" target="_blank" rel="noopener">王楚钦孙颖莎获总决赛混双冠军</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015/okPfcZEQQAgr0LHfgSFDdXMNarqQPAAXDBU9F5~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=0SWMMgovNBwmMR0LhRBDvcTybdM%3D&from=3218412987" alt="王楚钦孙颖莎获总决赛混双冠军" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">890.0万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E%E8%8E%B7%E6%80%BB%E5%86%B3%E8%B5%9B%E6%B7%B7%E5%8F%8C%E5%86%A0%E5%86%9B" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">14</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E6%94%B6%E5%AE%98%E4%B9%8B%E5%A4%9C" target="_blank" rel="noopener">WTT香港总决赛收官之夜</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oogHeQiQDaU3mCbcwEfiAGHADFQW9rEAJyi97e~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=kzUe6hY9vF%2F45q9LryJoZMIHAvg%3D&from=3218412987" alt="WTT香港总决赛收官之夜" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">889.5万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E6%94%B6%E5%AE%98%E4%B9%8B%E5%A4%9C" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">15</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E6%88%91%E7%9A%84%E8%84%91%E8%A2%8B%E4%BD%8F%E7%9D%80%E4%B8%80%E5%BA%A7%E6%B8%B8%E4%B9%90%E5%9B%AD" target="_blank" rel="noopener">我的脑袋住着一座游乐园</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015/oQMrBcyGENtFNAxAFgOEHX2E9bweDABmAfPImD~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=%2BTVo0mg3d6dkZVNa09nNUbWBNhI%3D&from=3218412987" alt="我的脑袋住着一座游乐园" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">知识</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">879.8万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E6%88%91%E7%9A%84%E8%84%91%E8%A2%8B%E4%BD%8F%E7%9D%80%E4%B8%80%E5%BA%A7%E6%B8%B8%E4%B9%90%E5%9B%AD" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">16</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E9%81%87%E5%88%B0%E4%BA%86%E5%B0%8F%E6%97%B6%E5%80%99%E7%9A%84%E8%87%AA%E5%B7%B1" target="_blank" rel="noopener">遇到了小时候的自己</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oAFghIxyvMFgAAiGiU9ETcAwIPAaBQZXTgOmr~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=kXoneTLbvOBcuSJEKhFz2ZGeihc%3D&from=3218412987" alt="遇到了小时候的自己" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">知识</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">873.3万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E9%81%87%E5%88%B0%E4%BA%86%E5%B0%8F%E6%97%B6%E5%80%99%E7%9A%84%E8%87%AA%E5%B7%B1" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">17</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E4%B8%80%E4%B8%AA%E4%BA%BA%E8%A6%81%E5%90%97" target="_blank" rel="noopener">真的没有一个人要吗</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015/oMBlfADayfITIF2RsX1egAgDAA91GRXQvdxfEJ~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=Sstk5OvTMeWXRIaSgsMfQj9EbF4%3D&from=3218412987" alt="真的没有一个人要吗" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">知识</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">863.0万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E4%B8%80%E4%B8%AA%E4%BA%BA%E8%A6%81%E5%90%97" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">18</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A63%3A4%E4%B8%8D%E6%95%8C%E9%9B%A8%E6%9E%9C%E6%97%A0%E7%BC%98%E5%86%B3%E8%B5%9B" target="_blank" rel="noopener">王楚钦3:4不敌雨果无缘决赛</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/owYIB2v4ILAEIPGgQ7rG8X7aHOOCbeWeyJ0eC4~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=ZpwBOPelZsInOOGJKPuHR924UMU%3D&from=3218412987" alt="王楚钦3:4不敌雨果无缘决赛" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">847.0万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A63%3A4%E4%B8%8D%E6%95%8C%E9%9B%A8%E6%9E%9C%E6%97%A0%E7%BC%98%E5%86%B3%E8%B5%9B" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">19</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BD%93%E9%AA%8C%E8%B4%B5%E5%B7%9E%E4%BC%A0%E7%BB%9F%E5%A9%9A%E7%A4%BC" target="_blank" rel="noopener">甲亢哥体验贵州传统婚礼</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015/ooN0sidAiI0IgjjwpdfoIvrAeJHK1BDbACLGBb~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=mHPKyk85GgjgywfuvIfYg4gSy7Q%3D&from=3218412987" alt="甲亢哥体验贵州传统婚礼" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">835.4万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BD%93%E9%AA%8C%E8%B4%B5%E5%B7%9E%E4%BC%A0%E7%BB%9F%E5%A9%9A%E7%A4%BC" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">20</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%AD%98%E5%9C%A8%E6%80%8E%E4%B9%88%E5%8F%98%E6%88%90%E4%BA%86%E9%BA%BB%E7%83%A6" target="_blank" rel="noopener">我的存在怎么变成了麻烦</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oAUAMcZiaPZPYBimKcypgAIncwxBExz6A8iND~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=XS8HFy8Pqk4GDoCXd0%2FlH5Qguzc%3D&from=3218412987" alt="我的存在怎么变成了麻烦" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">知识</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">825.4万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%AD%98%E5%9C%A8%E6%80%8E%E4%B9%88%E5%8F%98%E6%88%90%E4%BA%86%E9%BA%BB%E7%83%A6" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">21</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E5%88%98%E6%99%93%E8%89%B3%E7%82%B9%E8%AF%84%E8%8B%B1%E8%AF%AD%E5%9B%9B%E5%85%AD%E7%BA%A7" target="_blank" rel="noopener">刘晓艳点评英语四六级</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015/ooIQPZzIgV4ikz0yPNSzxcaRi1Kzd9AUBE3BA~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=SS6NAG%2FcbqN4s9nNGhZZMxbwwPw%3D&from=3218412987" alt="刘晓艳点评英语四六级" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">824.8万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E5%88%98%E6%99%93%E8%89%B3%E7%82%B9%E8%AF%84%E8%8B%B1%E8%AF%AD%E5%9B%9B%E5%85%AD%E7%BA%A7" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">22</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%A5%B3%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD" target="_blank" rel="noopener">秋冬女生的年度风格穿搭</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogWfOXo7rDnBHAX7PJBAzeNXUNBoge8BEG5MQo~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=Ev7nqnPdtncbjjnoOdY5B2B6Chk%3D&from=3218412987" alt="秋冬女生的年度风格穿搭" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">817.7万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%A5%B3%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">23</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95" target="_blank" rel="noopener">第十六届中国航展</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015/owNWPCf1jAa8F725AQFEEPEDWfi63ejEBBCgSQ~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=OhE%2Fa753k43k91RYJ80LNDVujTw%3D&from=3218412987" alt="第十六届中国航展" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">817.6万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">24</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%BF%9B%E8%A1%8C%E6%9B%B2%E7%BF%BB%E8%B7%B3" target="_blank" rel="noopener">王楚然进行曲翻跳</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015/ok9B4FAxCTpfArHisr53A0CdXOIAQeAwDQDCEg~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=z%2BRPN9WBm9TaibKFjTPwOHyFPLc%3D&from=3218412987" alt="王楚然进行曲翻跳" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">知识</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">814.3万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%BF%9B%E8%A1%8C%E6%9B%B2%E7%BF%BB%E8%B7%B3" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">25</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E5%BF%AB%E7%82%B9%E6%9D%A5%E5%88%B0%E6%88%91%E8%BA%AB%E8%BE%B9%E6%89%8B%E5%8A%BF%E8%88%9E%E5%A4%AA%E7%94%9C%E4%BA%86" target="_blank" rel="noopener">快点来到我身边手势舞太甜了</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oAU0ImLyuCGzsTRdBBGAQOO67NWANCkBfmIeeV~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=Hswz20zK%2B1%2BTtPov30d15307Atk%3D&from=3218412987" alt="快点来到我身边手势舞太甜了" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">知识</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">809.4万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E5%BF%AB%E7%82%B9%E6%9D%A5%E5%88%B0%E6%88%91%E8%BA%AB%E8%BE%B9%E6%89%8B%E5%8A%BF%E8%88%9E%E5%A4%AA%E7%94%9C%E4%BA%86" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">26</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E7%BA%B5%E6%A8%AA%E5%B7%85%E5%B3%B0%E8%B5%9B%E7%9C%81%E9%92%B1%E9%85%8D%E8%A3%85%E7%84%9A%E5%86%B3" target="_blank" rel="noopener">三角洲纵横巅峰赛省钱配装焚决</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015/o4AxCDjsIIpH72YQPe1eELeaYGPRVfQ4xnMyEA~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=rZ8K5a9SBNZgd4cHM9djXe2PyzQ%3D&from=3218412987" alt="三角洲纵横巅峰赛省钱配装焚决" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">781.3万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E7%BA%B5%E6%A8%AA%E5%B7%85%E5%B3%B0%E8%B5%9B%E7%9C%81%E9%92%B1%E9%85%8D%E8%A3%85%E7%84%9A%E5%86%B3" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">27</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E9%9C%8D%E5%90%AF%E5%88%9A%E7%8E%B0%E8%BA%AB%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A9%9A%E7%A4%BC%E8%BF%8E%E6%8E%A5%E5%AE%BE%E5%AE%A2" target="_blank" rel="noopener">霍启刚现身霍启山婚礼迎接宾客</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015/oUS1NFDM9AAWnQP4hdEQ7GBAIFjgczeGHrf04A~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=b4HNpuY9jaB6LS0pHPDQBIe2C%2Fg%3D&from=3218412987" alt="霍启刚现身霍启山婚礼迎接宾客" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">777.0万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E9%9C%8D%E5%90%AF%E5%88%9A%E7%8E%B0%E8%BA%AB%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A9%9A%E7%A4%BC%E8%BF%8E%E6%8E%A5%E5%AE%BE%E5%AE%A2" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">28</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%86%AC%E6%97%A5%E9%9B%AA%E6%99%AF%E5%B7%B2%E4%B8%8A%E7%BA%BF" target="_blank" rel="noopener">我的冬日雪景已上线</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o0ipAjkibdxcl8aAAQDIxNvt49IBDywcHLPYA~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=CeGK88mBAhwgGTD2XoYdAUNinW4%3D&from=3218412987" alt="我的冬日雪景已上线" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">775.8万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%86%AC%E6%97%A5%E9%9B%AA%E6%99%AF%E5%B7%B2%E4%B8%8A%E7%BA%BF" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">29</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E5%A5%87%E5%BC%82%E5%8D%9A%E5%A3%AB%E5%90%8D%E5%9C%BA%E9%9D%A2%E4%B9%9F%E6%98%AF%E6%BC%94%E4%B8%8A%E4%BA%86" target="_blank" rel="noopener">奇异博士名场面也是演上了</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogBR7OQf9rEZwoE9BVDc2dFK9S1HwAeE1Yq4IA~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=RZlYl8XLd1HX2QNJ%2B2EqCVDAn3g%3D&from=3218412987" alt="奇异博士名场面也是演上了" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">知识</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">775.4万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E5%A5%87%E5%BC%82%E5%8D%9A%E5%A3%AB%E5%90%8D%E5%9C%BA%E9%9D%A2%E4%B9%9F%E6%98%AF%E6%BC%94%E4%B8%8A%E4%BA%86" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">30</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E8%87%AA%E8%AF%81%E5%A0%AA%E6%AF%94%E6%BB%B4%E8%A1%80%E8%AE%A4%E4%BA%B2" target="_blank" rel="noopener">云初自证堪比滴血认亲</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015/ocET3eDf9riygDAsB0Bbqmi1HczGgA3I7rWJIA~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=%2BnGVN6DT13AHxx8ASyyP03epFDw%3D&from=3218412987" alt="云初自证堪比滴血认亲" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">娱乐</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">775.1万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E8%87%AA%E8%AF%81%E5%A0%AA%E6%AF%94%E6%BB%B4%E8%A1%80%E8%AE%A4%E4%BA%B2" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">31</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E5%85%A8%E5%91%98%E8%BF%9B%E5%85%A5%E8%B1%86%E5%8C%85%E5%90%AC%E5%86%99%E6%97%B6%E4%BB%A3" target="_blank" rel="noopener">全员进入豆包听写时代</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015/ooEbIBAL9qeGAyDrHFgRfRJr3nuAHEIgC86lB7~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=0nh7f4%2FkqydURGZpDSqs%2FeibzPs%3D&from=3218412987" alt="全员进入豆包听写时代" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">774.8万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E5%85%A8%E5%91%98%E8%BF%9B%E5%85%A5%E8%B1%86%E5%8C%85%E5%90%AC%E5%86%99%E6%97%B6%E4%BB%A3" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">32</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E9%A3%9F%E7%89%A9%E9%A3%9F%E7%89%A9%E5%BF%AB%E6%9D%A5%E5%88%B0%E6%88%91%E8%BA%AB%E8%BE%B9" target="_blank" rel="noopener">食物食物快来到我身边</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYAqEA4rnEIIi9FIdPdfBFBH4DxxhQIvaMeicw~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=DVwWg3BEo5%2FndipN0ANK04%2BCqgE%3D&from=3218412987" alt="食物食物快来到我身边" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">知识</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">773.3万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E9%A3%9F%E7%89%A9%E9%A3%9F%E7%89%A9%E5%BF%AB%E6%9D%A5%E5%88%B0%E6%88%91%E8%BA%AB%E8%BE%B9" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">33</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%86%AF%E4%BD%B3%E6%99%B6%E5%B8%A6%E5%A5%B3%E5%84%BF%E9%87%8D%E5%90%AF%E4%BA%BA%E7%94%9F" target="_blank" rel="noopener">此刻的生活冯佳晶带女儿重启人生</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015/os0czKViIZeMAIFEHBi1ASwBgpDW5AcwfijAAy~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=IYP6Gnhyxe0lrMJxjftdJAbNi6c%3D&from=3218412987" alt="此刻的生活冯佳晶带女儿重启人生" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">772.1万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%86%AF%E4%BD%B3%E6%99%B6%E5%B8%A6%E5%A5%B3%E5%84%BF%E9%87%8D%E5%90%AF%E4%BA%BA%E7%94%9F" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">34</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%94%A8%E4%BA%94%E5%AE%98%E5%B1%95%E7%8E%B0%E4%BD%A0%E7%9A%84love" target="_blank" rel="noopener">用五官展现你的love</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p3-sign.douyinpic.com/tos-cn-p-0015/ogABEkKcAzWQ8CkOfEMbeQVjaO27QOWAfoKBUM~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=2oDTkP9HUMTXYHul%2B3j9x2edDsw%3D&from=3218412987" alt="用五官展现你的love" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">知识</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">771.4万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%94%A8%E4%BA%94%E5%AE%98%E5%B1%95%E7%8E%B0%E4%BD%A0%E7%9A%84love" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">35</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%8E%8B%E5%8A%9B%E5%AE%8F%E7%BA%BD%E7%BA%A6%E6%BC%94%E5%94%B1%E4%BC%9A" target="_blank" rel="noopener">王力宏纽约演唱会</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oErBfYLP7QGkhvFARmLAePINWeQi7xJBacjJSC~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=vW2QN0BDj5PLYBczQ6CLpxcEOTY%3D&from=3218412987" alt="王力宏纽约演唱会" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">771.2万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%8E%8B%E5%8A%9B%E5%AE%8F%E7%BA%BD%E7%BA%A6%E6%BC%94%E5%94%B1%E4%BC%9A" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">36</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E5%B0%9D%E8%AF%95%E9%A9%AF%E6%9C%8D%E6%B2%B9%E8%9C%A1%E5%A4%B9%E5%85%8B" target="_blank" rel="noopener">尝试驯服油蜡夹克</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMrvP4w0xBEhQAZ2p8jcPCABiAxiaI8PXMzsD~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=M9Qm3MKuB0KHGPYjgIuy%2BOha6mA%3D&from=3218412987" alt="尝试驯服油蜡夹克" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">771.0万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E5%B0%9D%E8%AF%95%E9%A9%AF%E6%9C%8D%E6%B2%B9%E8%9C%A1%E5%A4%B9%E5%85%8B" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">37</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E6%9D%8E%E9%92%9F%E7%A1%95%E6%9D%A5%E6%88%90%E9%83%BD%E4%B9%9F%E8%A6%81%E5%90%83%E7%81%AB%E9%94%85" target="_blank" rel="noopener">李钟硕来成都也要吃火锅</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8QiqXv8Ev5AobjBwd3BPEXefnAiD1qwWIc1Ib~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=%2FuQam5xogJsmHtg03lqDm%2BdGQrQ%3D&from=3218412987" alt="李钟硕来成都也要吃火锅" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">770.7万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E6%9D%8E%E9%92%9F%E7%A1%95%E6%9D%A5%E6%88%90%E9%83%BD%E4%B9%9F%E8%A6%81%E5%90%83%E7%81%AB%E9%94%85" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">38</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E9%9F%A9%E7%B3%BB%E6%B7%A1%E4%BA%BA%E7%BE%8E%E5%A5%B3%E6%84%9F%E7%A9%BF%E6%90%AD%E6%80%9D%E8%B7%AF" target="_blank" rel="noopener">韩系淡人美女感穿搭思路</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-i-0813c001/oE9A3A8MAlAIfADriUNFEgdGECAfhAwZDgDSAE~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=Seud%2FwVSAzpeMqR9Gwz5ef3wuc4%3D&from=3218412987" alt="韩系淡人美女感穿搭思路" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">770.7万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E9%9F%A9%E7%B3%BB%E6%B7%A1%E4%BA%BA%E7%BE%8E%E5%A5%B3%E6%84%9F%E7%A9%BF%E6%90%AD%E6%80%9D%E8%B7%AF" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">39</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E8%8A%92%E5%B8%82%E8%BF%99%E8%B6%9F%E4%B8%8D%E8%B5%B6%E6%99%AF%E7%82%B9%E8%B5%B6%E9%A5%AD%E7%82%B9" target="_blank" rel="noopener">芒市这趟不赶景点赶饭点</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/3cc1b9c6f641450f9afc9f7740a50965_1796902623~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=0HYsaUSl8GGFc57SiHONa46rBFA%3D&from=3218412987" alt="芒市这趟不赶景点赶饭点" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">770.6万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E8%8A%92%E5%B8%82%E8%BF%99%E8%B6%9F%E4%B8%8D%E8%B5%B6%E6%99%AF%E7%82%B9%E8%B5%B6%E9%A5%AD%E7%82%B9" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">40</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87" target="_blank" rel="noopener">六级作文</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/owQgAEf8ynuBpeB7xtNWLgXvhGpMPDABALDecC~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=Dn7EVjX7A1eXHlX7GZ6D%2FiSJ5ug%3D&from=3218412987" alt="六级作文" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">769.3万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">41</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E9%99%88%E5%B0%8F%E6%98%A5%E7%99%BD%E6%97%A5%E6%A2%A6%E9%86%92reaction" target="_blank" rel="noopener">陈小春白日梦醒reaction</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oc8DBzEoesfbIAQe7bkXwDCMFOLecQ25wE4ADT~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=cBgEREmCQunIBW98Z42azjelW3Y%3D&from=3218412987" alt="陈小春白日梦醒reaction" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">769.2万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E9%99%88%E5%B0%8F%E6%98%A5%E7%99%BD%E6%97%A5%E6%A2%A6%E9%86%92reaction" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">42</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%BB%88%E4%BA%8E%E6%89%BE%E5%88%B0%E9%80%82%E5%90%88%E6%9C%AC%E5%91%BD%E5%B9%B4%E7%A9%BF%E7%9A%84%E7%BA%A2%E8%A3%99" target="_blank" rel="noopener">终于找到适合本命年穿的红裙</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-i-0813c001/oEXQlFC9DDrAF2ALkgAEALseEfSG3bAEVYIA5A~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=NZACheOtNnFjx17nCuk%2BY9T3FHo%3D&from=3218412987" alt="终于找到适合本命年穿的红裙" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">768.8万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%BB%88%E4%BA%8E%E6%89%BE%E5%88%B0%E9%80%82%E5%90%88%E6%9C%AC%E5%91%BD%E5%B9%B4%E7%A9%BF%E7%9A%84%E7%BA%A2%E8%A3%99" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">43</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E6%B7%A1%E4%BA%BA%E7%9A%84%E9%9F%A9%E7%B3%BB%E6%9D%BE%E5%BC%9B%E6%84%9F%E7%A9%BF%E6%90%AD" target="_blank" rel="noopener">淡人的韩系松弛感穿搭</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMRAtHCg3FhWACee9r0i9RwoSEIIfErDQdFQ8j~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=lGvh470reh6AVwPur22QCBZleFk%3D&from=3218412987" alt="淡人的韩系松弛感穿搭" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">768.7万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E6%B7%A1%E4%BA%BA%E7%9A%84%E9%9F%A9%E7%B3%BB%E6%9D%BE%E5%BC%9B%E6%84%9F%E7%A9%BF%E6%90%AD" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">44</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%BB%88%E4%BA%8E%E7%AD%89%E5%88%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%B8%8D%E5%A4%9F%E5%90%8D%E5%8F%B0%E8%AF%8D" target="_blank" rel="noopener">终于等到虞书欣不够名台词</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p9-sign.douyinpic.com/tos-cn-p-0015/oMmPTsW5pAqxbFP9iIIB94azBPEilQh36iRAv~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=sAKTk6NwuHV3TLtRGpQRbbYYkiw%3D&from=3218412987" alt="终于等到虞书欣不够名台词" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">768.4万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%BB%88%E4%BA%8E%E7%AD%89%E5%88%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%B8%8D%E5%A4%9F%E5%90%8D%E5%8F%B0%E8%AF%8D" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">45</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%94%B0%E9%A6%A5%E7%94%84%E5%8F%B0%E5%8C%97%E6%BC%94%E5%94%B1%E4%BC%9A" target="_blank" rel="noopener">田馥甄台北演唱会</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0iZcY9AAEAfBIgdArOwl51noBifWQHBTUQ5M8~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=DE2aCTXQwdEipHnqptv7G7U1MZo%3D&from=3218412987" alt="田馥甄台北演唱会" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">热榜</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">767.9万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%94%B0%E9%A6%A5%E7%94%84%E5%8F%B0%E5%8C%97%E6%BC%94%E5%94%B1%E4%BC%9A" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">46</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/ONER%E8%A5%BF%E5%AE%89%E6%BC%94%E5%94%B1%E4%BC%9A" target="_blank" rel="noopener">ONER西安演唱会</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p3-sign.douyinpic.com/tos-cn-p-0015/o0WVrAI3nFBBgdAfIPAAB6DdpDix9HSiu8S5fF~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=sYjErkADogGf9OUY2D4nHVa06DI%3D&from=3218412987" alt="ONER西安演唱会" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">767.5万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/ONER%E8%A5%BF%E5%AE%89%E6%BC%94%E5%94%B1%E4%BC%9A" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">47</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E5%B0%8F%E5%B8%85%E5%AE%9D%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3%E9%BB%91%E9%A9%AC" target="_blank" rel="noopener">小帅宝喜人奇妙夜3黑马</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015/oIFxlP9PIWihQ9bA7SHykriTB5EIbvsA8IaTh~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=Ve4WfIdYbhVjrjfxRSofKxAB0uw%3D&from=3218412987" alt="小帅宝喜人奇妙夜3黑马" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">767.3万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E5%B0%8F%E5%B8%85%E5%AE%9D%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3%E9%BB%91%E9%A9%AC" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">48</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E7%AA%81%E5%8F%91%E4%B8%8D%E9%80%82%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8F%96%E6%B6%88" target="_blank" rel="noopener">王嘉尔突发不适成都演唱会取消</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015/o4HrikwfxAjhD98hgIF7HPCDEfl8tATEAABodI~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=1JnxO%2F81bCpiR1zzafEuGSZY4P4%3D&from=3218412987" alt="王嘉尔突发不适成都演唱会取消" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">767.3万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E7%AA%81%E5%8F%91%E4%B8%8D%E9%80%82%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8F%96%E6%B6%88" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="rank normal">49</span>
+                                <h3 class="card-title">
+                                    <a href="https://www.douyin.com/search/%E7%8C%9B%E8%99%8E%E7%8C%9B%E8%99%8E%E5%92%94%E5%92%94%E5%92%94" target="_blank" rel="noopener">猛虎猛虎咔咔咔</a>
+                                </h3>
+                            </div>
+                            <div class="card-body">
+                                <img class="card-cover" src="https://p11-sign.douyinpic.com/tos-cn-p-0015/oM4PvjqITQaiAQBrzbUvW18nvIyAaviiDAIxK~noop.jpeg?lk3s=bfd515bb&x-expires=1797184800&x-signature=o12icE9zNu8q1xeZEq%2FaI%2F2I8RU%3D&from=3218412987" alt="猛虎猛虎咔咔咔" loading="lazy" onerror="this.style.display='none'">
+                                <div class="card-summary">普通</div>
+                            </div>
+                            <div class="card-footer">
+                                <span class="hot-value">766.8万</span>
+                                <a class="card-link" href="https://www.douyin.com/search/%E7%8C%9B%E8%99%8E%E7%8C%9B%E8%99%8E%E5%92%94%E5%92%94%E5%92%94" target="_blank" rel="noopener">查看详情 →</a>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>📅 生成时间: 2026-12-13 14:11:44</p>
+            <p style="margin-top: 8px;">数据来源: 36氪、百度热搜、抖音热榜 | 本页面为静态页面，可直接保存分享</p>
+        </footer>
+    </div>
+
+    <script>
+        function switchTab(tabId) {
+            var btns = document.querySelectorAll(".tab-btn");
+            var panels = document.querySelectorAll(".tab-panel");
+            for (var i = 0; i < btns.length; i++) {
+                btns[i].classList.remove("active");
+            }
+            for (var j = 0; j < panels.length; j++) {
+                panels[j].classList.remove("active");
+            }
+            document.querySelector("[data-tab=" + tabId + "]").classList.add("active");
+            document.getElementById("tab-" + tabId).classList.add("active");
+        }
+    </script>
+</body>
+</html>
