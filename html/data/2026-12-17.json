@@ -1,0 +1,1517 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:54:50.815309",
+  "sources": [
+    "36氪",
+    "百度",
+    "抖音"
+  ],
+  "data": {
+    "36氪": [
+      {
+        "rank": 1,
+        "title": "今天，全网都被GPT-6.3震了：碎纸、微信打码、屏幕密码全还原",
+        "hot_value": 158589,
+        "hot_text": "158,589阅读",
+        "summary": "新智元",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_f8e93be6877f47759f25aa05e1d82980@5091053@ai_oswg1021269oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115508681836293",
+        "source": "36氪"
+      },
+      {
+        "rank": 2,
+        "title": "刚刚，谷歌全新模型Gemini Titanium上线",
+        "hot_value": 25463,
+        "hot_text": "25,463阅读",
+        "summary": "新智元",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_8474c05372004887930f7932760a4df6@5091053@ai_oswg1058296oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115587242788616",
+        "source": "36氪"
+      },
+      {
+        "rank": 3,
+        "title": "《复联 5》口碑出炉，看电影前你需要知道这些",
+        "hot_value": 23200,
+        "hot_text": "23,200阅读",
+        "summary": "爱范儿",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_1b57d80cf9a8461588994969ef3a8e19@000000@ai_oswg443413oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114398903682819",
+        "source": "36氪"
+      },
+      {
+        "rank": 4,
+        "title": "8点1氪丨红果推“1.9元免广告1天”，每月近60元；名创优品就“分层社保”问题道歉；欧盟拟禁止AI裁人",
+        "hot_value": 20597,
+        "hot_text": "20,597阅读",
+        "summary": "8点1氪",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_ba371b77f091449b8df3a6a11f406324@1200352198_oswg82784oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
+        "url": "https://36kr.com/p/4115558863701763",
+        "source": "36氪"
+      },
+      {
+        "rank": 5,
+        "title": "中国版 Skydive 来了：更低成本，更开源",
+        "hot_value": 19311,
+        "hot_text": "19,311阅读",
+        "summary": "36氪产业创新",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_5436e7c874ef449ca6d863797fb401d0@5925182_oswg1015577oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
+        "url": "https://36kr.com/p/4114607440856580",
+        "source": "36氪"
+      },
+      {
+        "rank": 6,
+        "title": "炸场的Skydive，两位中国学生三年前就想到了？还有个加入了OpenAI",
+        "hot_value": 18141,
+        "hot_text": "18,141阅读",
+        "summary": "机器之心",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_03788945f8a94a8d859507972093751e@000000@ai_oswg476966oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114520898520580",
+        "source": "36氪"
+      },
+      {
+        "rank": 7,
+        "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+        "hot_value": 17132,
+        "hot_text": "17,132阅读",
+        "summary": "爱范儿",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_6ff7a58e5c2442129a518894257a1a92@5091053@ai_oswg888382oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115498999662084",
+        "source": "36氪"
+      },
+      {
+        "rank": 8,
+        "title": "2027 年，有个比 iPhone 更值得期待的硬件",
+        "hot_value": 10649,
+        "hot_text": "10,649阅读",
+        "summary": "爱范儿",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_2d43ad0566804416baf816dcca2dcee3@000000@ai_oswg207835oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114739254609672",
+        "source": "36氪"
+      },
+      {
+        "rank": 9,
+        "title": "突如其来的小汽车消费税改，能不能激活2027车市？",
+        "hot_value": 10471,
+        "hot_text": "10,471阅读",
+        "summary": "汽车公社",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_0226599705544b4d9897eaa3ea4f3002@5888275@ai_oswg1013702oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114393365480961",
+        "source": "36氪"
+      },
+      {
+        "rank": 10,
+        "title": "刚刚，GPT-6.3满分通关ARC-AGI-3，同日攻克丘成桐四极小球面猜想",
+        "hot_value": 9032,
+        "hot_text": "9,032阅读",
+        "summary": "新智元",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_dcc43bb941de4e43a2af7c0d5fae127c@5091053@ai_oswg838357oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115563759847176",
+        "source": "36氪"
+      },
+      {
+        "rank": 11,
+        "title": "清华博士后联手GPT-6.3，挑战41年椭圆曲线难题，10小时找出新解",
+        "hot_value": 8854,
+        "hot_text": "8,854阅读",
+        "summary": "新智元",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_d25c64bca10f41ddb06d2b3a2c2d4586@5091053@ai_oswg868693oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115573397309184",
+        "source": "36氪"
+      },
+      {
+        "rank": 12,
+        "title": "冯骥说的，我不同意",
+        "hot_value": 8716,
+        "hot_text": "8,716阅读",
+        "summary": "36氪的朋友们",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_f34e448f986e4c7c9a4c1055cce9170e@5888275@ai_oswg967110oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114755505063428",
+        "source": "36氪"
+      },
+      {
+        "rank": 13,
+        "title": "两三百块的新国标充电宝，暴击打工人的钱包",
+        "hot_value": 8700,
+        "hot_text": "8,700阅读",
+        "summary": "新周刊",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_00b79fdddc0c4f03940957411fd79fb4@5888275@ai_oswg883462oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114829785810433",
+        "source": "36氪"
+      },
+      {
+        "rank": 14,
+        "title": "给大家展示下汽水音乐有多恐怖",
+        "hot_value": 8662,
+        "hot_text": "8,662阅读",
+        "summary": "硬核看板",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_a2b1074666094bc9bf35f2cf402ec404@5888275@ai_oswg879288oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114823555729159",
+        "source": "36氪"
+      },
+      {
+        "rank": 15,
+        "title": "“大上下文”时代要来了？",
+        "hot_value": 7869,
+        "hot_text": "7,869阅读",
+        "summary": "字母AI",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_1baa2fcef576477685a8725d9e4c29c9@5091053@ai_oswg856732oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114374566823683",
+        "source": "36氪"
+      },
+      {
+        "rank": 16,
+        "title": "马斯克把三星墙脚挖塌了",
+        "hot_value": 7776,
+        "hot_text": "7,776阅读",
+        "summary": "字母榜",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_aeb49a773469491db0987937e76df34c@5888275@ai_oswg1231776oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114387576751621",
+        "source": "36氪"
+      },
+      {
+        "rank": 17,
+        "title": "拯救 VOGUE 优衣库翻车穿搭，Midjourney 审美凭啥一眼高级？",
+        "hot_value": 7492,
+        "hot_text": "7,492阅读",
+        "summary": "爱范儿",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_9edc059e9fc44d82a96bd11345dd62b5@5091053@ai_oswg775644oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115533062211075",
+        "source": "36氪"
+      },
+      {
+        "rank": 18,
+        "title": "负15亿，从资本宠儿到资不抵债，“北美传奇咖啡”啃不动中国市场？",
+        "hot_value": 7384,
+        "hot_text": "7,384阅读",
+        "summary": "红餐网",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_5849a7089a284dd084403d7c7b2cf260@5888275@ai_oswg884881oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114836998784517",
+        "source": "36氪"
+      },
+      {
+        "rank": 19,
+        "title": "外卖补贴消失后的第二个冬天，茶饮连锁在靠什么过冬？",
+        "hot_value": 7184,
+        "hot_text": "7,184阅读",
+        "summary": "剁椒Spicy",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_9986c9a9345d41aa98cab654ba35ac91@5888275@ai_oswg977629oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114839724381825",
+        "source": "36氪"
+      },
+      {
+        "rank": 20,
+        "title": "谁在批量制造漂亮饭？",
+        "hot_value": 7068,
+        "hot_text": "7,068阅读",
+        "summary": "有数DataVision",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_d1e3524ab4504952935da6e011599a18@5091053@ai_oswg881382oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114884319708672",
+        "source": "36氪"
+      },
+      {
+        "rank": 21,
+        "title": "豆包工作DAU超过1200万，它解了企业Agent极难的一道题",
+        "hot_value": 7045,
+        "hot_text": "7,045阅读",
+        "summary": "晓曦",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_284e1a71c5b54c95b3edc6eaf497c607@1215450627_oswg321880oswg600oswg400_img_png",
+        "url": "https://36kr.com/p/4114581493515783",
+        "source": "36氪"
+      },
+      {
+        "rank": 22,
+        "title": "温州三兄弟，卖汽车雨刮器，一年赚10亿，要IPO",
+        "hot_value": 6537,
+        "hot_text": "6,537阅读",
+        "summary": "铅笔道",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_832fbe81bcc241c89fd5275924f3d0ca@5888275@ai_oswg859286oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114690188494595",
+        "source": "36氪"
+      },
+      {
+        "rank": 23,
+        "title": "人均过百的台州小酒馆，成下一个云贵川Bistro了？",
+        "hot_value": 5944,
+        "hot_text": "5,944阅读",
+        "summary": "新周刊",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_bc84aa817503446f8ac919c2652bbb49@5888275@ai_oswg1145978oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114772016580360",
+        "source": "36氪"
+      },
+      {
+        "rank": 24,
+        "title": "民航局回应充电宝新规，我们的充电宝还能带上飞机吗？",
+        "hot_value": 5821,
+        "hot_text": "5,821阅读",
+        "summary": "爱范儿",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_daa1700f4173437da227a7d4fbbe402a@5091053@ai_oswg913354oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115710815340296",
+        "source": "36氪"
+      },
+      {
+        "rank": 25,
+        "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款：让Claude和Codex同台组队写代码",
+        "hot_value": 5813,
+        "hot_text": "5,813阅读",
+        "summary": "极客邦科技InfoQ",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_cef771e4815b4c6c9b875bf18a6000f0@000000@ai_oswg359819oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114596138010112",
+        "source": "36氪"
+      },
+      {
+        "rank": 26,
+        "title": "AI黑客不怕防火墙，但是怕俄罗斯方块",
+        "hot_value": 5798,
+        "hot_text": "5,798阅读",
+        "summary": "字母AI",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_6937874678364937950a4c52e39b6fd1@5888275@ai_oswg1083301oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114823171413888",
+        "source": "36氪"
+      },
+      {
+        "rank": 27,
+        "title": "90后集体掌权AI，大厂的老人们也该挪挪位子了",
+        "hot_value": 5397,
+        "hot_text": "5,397阅读",
+        "summary": "硅基观察Pro",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_bbbbd56c56f24a9ebaf34f0e72343b5f@5888275@ai_oswg981134oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114803421021702",
+        "source": "36氪"
+      },
+      {
+        "rank": 28,
+        "title": "Kimi K3退场、Flash接棒，杨植麟向现实低头？",
+        "hot_value": 5297,
+        "hot_text": "5,297阅读",
+        "summary": "Tech星球",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_f43b6026168344eca39e7d278a35565b@5091053@ai_oswg843568oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115502612612873",
+        "source": "36氪"
+      },
+      {
+        "rank": 29,
+        "title": "AI江湖变天：下场的CEO、集权的90后与重划的战区",
+        "hot_value": 5220,
+        "hot_text": "5,220阅读",
+        "summary": "智东西",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_fdea0c2358bd41bfa7d4dc8553548637@5888275@ai_oswg874176oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114738650400516",
+        "source": "36氪"
+      },
+      {
+        "rank": 30,
+        "title": "很快的Skydive，和昂贵的“AI速度”",
+        "hot_value": 5212,
+        "hot_text": "5,212阅读",
+        "summary": "36氪的朋友们",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_84eb688027484a6bb9748f17757f6fca@5888275@ai_oswg943206oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114574706067201",
+        "source": "36氪"
+      },
+      {
+        "rank": 31,
+        "title": "年轻人爱上“买库存”？百元“剩衣”被抢空，一个月爆卖数百万",
+        "hot_value": 5081,
+        "hot_text": "5,081阅读",
+        "summary": "天下网商",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_f7bf4e3590334984892a80ec8d877ce3@5091053@ai_oswg877418oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114912138413824",
+        "source": "36氪"
+      },
+      {
+        "rank": 32,
+        "title": "日本“违背道德的食品”卖了2000亿，网友：中国辣条螺蛳粉轻易碾压",
+        "hot_value": 4989,
+        "hot_text": "4,989阅读",
+        "summary": "木禾商业财经",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_b30d9e45b989438a8aa0b17a837ba595@5888275@ai_oswg893786oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114502321198976",
+        "source": "36氪"
+      },
+      {
+        "rank": 33,
+        "title": "阿莫迪把黄仁勋甩在了身后，华尔街的喜好变了？",
+        "hot_value": 4850,
+        "hot_text": "4,850阅读",
+        "summary": "凤凰网科技",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_76e2b71fc26b47afb4fa4f4336fae7d9@5888275@ai_oswg1091688oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114799210874626",
+        "source": "36氪"
+      },
+      {
+        "rank": 34,
+        "title": "狂喷AI四十小时，xQc“奴役式”编程居然成了？",
+        "hot_value": 4681,
+        "hot_text": "4,681阅读",
+        "summary": "酷玩实验室",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_4284773eb6e84c7785b9af4a9ba21e56@5091053@ai_oswg1040247oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115509244724992",
+        "source": "36氪"
+      },
+      {
+        "rank": 35,
+        "title": "AI电商这几年，到底有没有让商家真正变好？",
+        "hot_value": 4504,
+        "hot_text": "4,504阅读",
+        "summary": "听筒Tech",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_f2015188827c4af28ce829ca101d9955@5888275@ai_oswg983926oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114735752566657",
+        "source": "36氪"
+      },
+      {
+        "rank": 36,
+        "title": "2026互联网暗战：流量贬值、外卖换战场，大厂抢着用AI接管所有",
+        "hot_value": 4442,
+        "hot_text": "4,442阅读",
+        "summary": "强调Next",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_7077a0f02eba49d98dc23a5a9b482159@5888275@ai_oswg876425oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114827575383938",
+        "source": "36氪"
+      },
+      {
+        "rank": 37,
+        "title": "明年或有超5000万部全新手机，用上二手存储芯片",
+        "hot_value": 4211,
+        "hot_text": "4,211阅读",
+        "summary": "36氪的朋友们",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_81c851b8c8a943c1ba9c5ece52dea256@5091053@ai_oswg708359oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115509124072962",
+        "source": "36氪"
+      },
+      {
+        "rank": 38,
+        "title": "美国穷人在卖血，中国工厂在用大米“造血”",
+        "hot_value": 4127,
+        "hot_text": "4,127阅读",
+        "summary": "星海情报局",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_2c6dba5e20bb40c791bd8e5d3bbf7ad7@000000@ai_oswg370944oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114713400296964",
+        "source": "36氪"
+      },
+      {
+        "rank": 39,
+        "title": "字节把毛巾拧到了芯片上",
+        "hot_value": 4104,
+        "hot_text": "4,104阅读",
+        "summary": "乱翻书",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_420e087a707d4ec6b4596bd0053435f9@5091053@ai_oswg1078590oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115528935180041",
+        "source": "36氪"
+      },
+      {
+        "rank": 40,
+        "title": "不止国行 Apple 智能，iOS 27.3 还有这些值得关注的新特性",
+        "hot_value": 4073,
+        "hot_text": "4,073阅读",
+        "summary": "少数派",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_efb40ae41bd9439dbefa6cc05205215c@000000@ai_oswg229295oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114383131117315",
+        "source": "36氪"
+      },
+      {
+        "rank": 41,
+        "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+        "hot_value": 3857,
+        "hot_text": "3,857阅读",
+        "summary": "极客邦科技InfoQ",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_bc557337fbbe406d8a3f27fb649c6de9@000000@ai_oswg245428oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114596027729414",
+        "source": "36氪"
+      },
+      {
+        "rank": 42,
+        "title": "清华博士后单人论文刷屏，37页详解椭圆曲线密码学核心难题",
+        "hot_value": 3842,
+        "hot_text": "3,842阅读",
+        "summary": "量子位",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_e4b3dc589d3e45fa8b502089d20357a7@5888275@ai_oswg869451oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114741581727234",
+        "source": "36氪"
+      },
+      {
+        "rank": 43,
+        "title": "牛奶没断、供货商换了，这轮乳业洗牌才刚开始",
+        "hot_value": 3711,
+        "hot_text": "3,711阅读",
+        "summary": "红餐供应链指南",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_75c13523029a4fb49a7e3114d17abc6f@5888275@ai_oswg860672oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114803427739395",
+        "source": "36氪"
+      },
+      {
+        "rank": 44,
+        "title": "Anthropic阿莫迪：AI刹车限速，盖茨：+1",
+        "hot_value": 3688,
+        "hot_text": "3,688阅读",
+        "summary": "蓝洞商业",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_8170e93a65674515996ddfb2fbfed138@5888275@ai_oswg837322oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114775892346376",
+        "source": "36氪"
+      },
+      {
+        "rank": 45,
+        "title": "《复联5》画了张超级大饼，“噎停”28支概念股",
+        "hot_value": 3634,
+        "hot_text": "3,634阅读",
+        "summary": "骨朵网络影视",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_07bccff1b3284add8ec85753fe06bf24@5091053@ai_oswg856351oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114874624231171",
+        "source": "36氪"
+      },
+      {
+        "rank": 46,
+        "title": "中科院博士的百亿独角兽，要去上海IPO了",
+        "hot_value": 3565,
+        "hot_text": "3,565阅读",
+        "summary": "融资中国",
+        "cover": "https://img.36krcdn.com/hsossms/20261216/v2_21d8843b67764eb99aace31388bb836e@5888275@ai_oswg1112271oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114569014543876",
+        "source": "36氪"
+      },
+      {
+        "rank": 47,
+        "title": "豆包的生态攻防战",
+        "hot_value": 3534,
+        "hot_text": "3,534阅读",
+        "summary": "全天候科技",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_36afd1bbfd9041ddb6d1e4edfea153d1@5091053@ai_oswg713913oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115094188738049",
+        "source": "36氪"
+      },
+      {
+        "rank": 48,
+        "title": "Meta 突发 Muse Video 2 与 Muse Image 2，屠榜 Arena 视频第一",
+        "hot_value": 3511,
+        "hot_text": "3,511阅读",
+        "summary": "AI前线",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_600a10677cce4b25ab83135f20c2547a@000000@ai_oswg369501oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4115692492310277",
+        "source": "36氪"
+      },
+      {
+        "rank": 49,
+        "title": "2026年手机槽点功能集锦来了：AI键、高刷、AI帮拍，一个比一个鸡肋",
+        "hot_value": 3488,
+        "hot_text": "3,488阅读",
+        "summary": "雷科技",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_0fcc7aabe21142d89fe09a5083f9d818@5091053@ai_oswg884906oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114966038615685",
+        "source": "36氪"
+      },
+      {
+        "rank": 50,
+        "title": "谁在重新定义中国小车？",
+        "hot_value": 3403,
+        "hot_text": "3,403阅读",
+        "summary": "新眸",
+        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_b3fc0cf4f62441f88d378ea50ae9617b@5091053@ai_oswg936499oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+        "url": "https://36kr.com/p/4114945973192453",
+        "source": "36氪"
+      }
+    ],
+    "百度": [
+      {
+        "rank": 1,
+        "title": "习近平圆满结束出席G20峰会",
+        "hot_value": "790万",
+        "hot_text": "790万",
+        "summary": "当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。前往机场途中，华侨华人和留学生代表挥舞中美两国国旗，热烈祝贺习近平主席出席二十国集团领导人第二十一次峰会圆满成功。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%86%E6%BB%A1%E7%BB%93%E6%9D%9F%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 2,
+        "title": "羊年春晚官宣",
+        "hot_value": "780万",
+        "hot_text": "780万",
+        "summary": "12月17日，中央广播电视总台发布2027年羊年春晚主题与主标识。晚会以“绵绵吉祥 喜气洋洋”为主题，主标识定名“绵绵吉祥纹”，彰显中华神韵。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/39f875d7b3d745833c18b3d9f36ce4e1",
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%AE%98%E5%AE%A3&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 3,
+        "title": "特朗普G20散场前突然“送礼”",
+        "hot_value": "771万",
+        "hot_text": "771万",
+        "summary": "12月15日，美国总统特朗普在G20峰会结束前突然给各国领导人送了个“意外惊喜”。特朗普建议领导人们把面前的蓝色玻璃席牌带回家，因为它价格不菲，有领导人当场拆走。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/6a80aa6a5cf5cd0a31f69720612e768b",
+        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AEG20%E6%95%A3%E5%9C%BA%E5%89%8D%E7%AA%81%E7%84%B6%E2%80%9C%E9%80%81%E7%A4%BC%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 4,
+        "title": "共享中国机遇 实现共同繁荣",
+        "hot_value": "761万",
+        "hot_text": "761万",
+        "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团（G20）领导人第二十一次峰会。在峰会第一阶段会议围绕“增长和去监管”议题讨论时，习近平主席发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话。国际人士认为，习近平主席的重要讲话为各方共享中国机遇、实现共同繁荣注入强大信心。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+        "url": "https://www.baidu.com/s?wd=%E5%85%B1%E4%BA%AB%E4%B8%AD%E5%9B%BD%E6%9C%BA%E9%81%87+%E5%AE%9E%E7%8E%B0%E5%85%B1%E5%90%8C%E7%B9%81%E8%8D%A3&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 5,
+        "title": "特朗普：若美不卖 中国很快能造好芯片",
+        "hot_value": "752万",
+        "hot_text": "752万",
+        "summary": "当地时间12月14日，美国总统特朗普在佛罗里达州就芯片出口管制问题表态，称若美国不卖，中国很快就能造出非常好的芯片，并称自己是自由市场主义者，支持放松管制。此前，美国商务部发布新规对半导体等领域新增出口管制。对此，中国商务部回应，敦促美方纠正错误做法，并将采取必要措施坚决维护自身正当权益。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/89a68dca9b9d7663755251dac8f0eee6",
+        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8B%A5%E7%BE%8E%E4%B8%8D%E5%8D%96+%E4%B8%AD%E5%9B%BD%E5%BE%88%E5%BF%AB%E8%83%BD%E9%80%A0%E5%A5%BD%E8%8A%AF%E7%89%87&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 6,
+        "title": "武汉全市出现暴雪到大暴雪",
+        "hot_value": "742万",
+        "hot_text": "742万",
+        "summary": "14日晚8点至16日早7时，武汉市气象台通报显示，武汉全市大部出现暴雪到大暴雪。累计雨雪量21.9至36.2毫米，最大积雪深度10到16厘米。除江夏外，均突破1961年以来12月历史极值。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/8e55da40d3b2e676e7a1683c8994c1e9",
+        "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E5%85%A8%E5%B8%82%E5%87%BA%E7%8E%B0%E6%9A%B4%E9%9B%AA%E5%88%B0%E5%A4%A7%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 7,
+        "title": "女子带狗吃自助火锅 门店被永久关停",
+        "hot_value": "733万",
+        "hot_text": "733万",
+        "summary": "12月15日，南京有网友发布视频称，一名女子带宠物狗进入十尾鲜自助小火锅门店就餐，把宠物狗放在餐厅座椅上，自己屁股下还垫着塑料袋，该行为引发大量网友声讨。十尾鲜自助小火锅官方随即发布致歉声明，宣布立即永久关停涉事的万谷慧店，并对店长及管理组通报处理。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/756213504206c9e8fd33afd36e3fe38b",
+        "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%90%83%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85+%E9%97%A8%E5%BA%97%E8%A2%AB%E6%B0%B8%E4%B9%85%E5%85%B3%E5%81%9C&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 8,
+        "title": "广东女生考编进鹤岗气象台：很幸福",
+        "hot_value": "723万",
+        "hot_text": "723万",
+        "summary": "一名广东女生考编进入黑龙江鹤岗气象台。她表示，此前刚来时受不了10月份的寒冷，但后来发现室内比南方暖和。她认为鹤岗交通、购物方便，生活舒适无压力，幸福指数较高，感叹“哪有宁古塔”，并欢迎南方朋友来东北。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/3d666c7b022ce899aa50665f54451905",
+        "url": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%A5%B3%E7%94%9F%E8%80%83%E7%BC%96%E8%BF%9B%E9%B9%A4%E5%B2%97%E6%B0%94%E8%B1%A1%E5%8F%B0%EF%BC%9A%E5%BE%88%E5%B9%B8%E7%A6%8F&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 9,
+        "title": "男子钓3斤半大黄鱼卖3000被说亏了",
+        "hot_value": "713万",
+        "hot_text": "713万",
+        "summary": "男子钓上3斤半野生大黄鱼，到岸上后有人抢着要，因不懂行情将鱼3000元卖出，网友直呼卖便宜了。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/cb13c9bf8cc59fa8ea6404ff3a49d8a5",
+        "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E9%92%933%E6%96%A4%E5%8D%8A%E5%A4%A7%E9%BB%84%E9%B1%BC%E5%8D%963000%E8%A2%AB%E8%AF%B4%E4%BA%8F%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 10,
+        "title": "雨雪冰冻来袭 这些风险需警惕",
+        "hot_value": "704万",
+        "hot_text": "704万",
+        "summary": "据气象预报，17日夜间起至19日，黄河以南大部地区将再次出现大范围雨雪冰冻天气过程，哪些风险需警惕，一文了解。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/c3142018512a2994f40ed25d3a3640d2",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E6%9D%A5%E8%A2%AD+%E8%BF%99%E4%BA%9B%E9%A3%8E%E9%99%A9%E9%9C%80%E8%AD%A6%E6%83%95&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 11,
+        "title": "一晚上偷了近百斤萝卜 全都用来喂鹅",
+        "hot_value": "694万",
+        "hot_text": "694万",
+        "summary": "12月9日，浙江宁波石碶派出所抓获两名盗窃农作物的嫌疑人。此前11月28日晚，两人因家中大鹅缺草料，潜入陈师傅菜地偷走近百斤萝卜全部用于喂鹅。目前，两人已被依法行政处罚，退赔工作正在进行中。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/5113d71cdec0d5771d9e59f7331f3760",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%80%E6%99%9A%E4%B8%8A%E5%81%B7%E4%BA%86%E8%BF%91%E7%99%BE%E6%96%A4%E8%90%9D%E5%8D%9C+%E5%85%A8%E9%83%BD%E7%94%A8%E6%9D%A5%E5%96%82%E9%B9%85&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 12,
+        "title": "山西大同一村出现野生豹子系谣言",
+        "hot_value": "685万",
+        "hot_text": "685万",
+        "summary": "近期，网上流传“大同市云州区周士庄镇散岔村出现野生豹子”的相关短视频，经属地有关部门核实，并未发生此类事件，该信息属于谣言信息。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/00adc16223830d8752de49cd8c7bef15",
+        "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E5%A4%A7%E5%90%8C%E4%B8%80%E6%9D%91%E5%87%BA%E7%8E%B0%E9%87%8E%E7%94%9F%E8%B1%B9%E5%AD%90%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 13,
+        "title": "“性商教母”周媛被罚后改名再授课",
+        "hot_value": "675万",
+        "hot_text": "675万",
+        "summary": "近日，媒体发现“性商教母”周媛被罚后将原品牌更名为“向上她学”，并于11月新增“AI情感咨询”功能，线上线下课程仍售卖。此前，2026年1月，湖南长沙雨花区市监局等部门对其立案调查，4月2日依法从重处罚。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/91614eed5da80885281f65f7cd8496a8",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%80%A7%E5%95%86%E6%95%99%E6%AF%8D%E2%80%9D%E5%91%A8%E5%AA%9B%E8%A2%AB%E7%BD%9A%E5%90%8E%E6%94%B9%E5%90%8D%E5%86%8D%E6%8E%88%E8%AF%BE&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 14,
+        "title": "娜然现在的黑头发都是染的",
+        "hot_value": "665万",
+        "hot_text": "665万",
+        "summary": "演员娜然在近期采访中自曝，目前呈现的黑发均为染发所致。因拍摄及等待《封神》上映期间压力巨大，其右侧鬓角头发短期内大面积变白，她调侃称拍戏压力远超结婚。此前，其与霍启山的婚礼引发外界关注。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/aa50d908eda5aa5cba90eb64cc5a08e2",
+        "url": "https://www.baidu.com/s?wd=%E5%A8%9C%E7%84%B6%E7%8E%B0%E5%9C%A8%E7%9A%84%E9%BB%91%E5%A4%B4%E5%8F%91%E9%83%BD%E6%98%AF%E6%9F%93%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 15,
+        "title": "宁静：118斤在娱乐圈还是胖子",
+        "hot_value": "656万",
+        "hot_text": "656万",
+        "summary": "近日，宁静自曝最胖时在拍《阳光灿烂的日子》达130多斤，因被通知减肥，饿了10天瘦了10斤。她透露目前体重约118斤，并直言在娱乐圈118斤算胖子，因其他女演员大多才100来斤，脸才好看。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/ec4dd92a514408e8ffd0ffd7ee7e865f",
+        "url": "https://www.baidu.com/s?wd=%E5%AE%81%E9%9D%99%EF%BC%9A118%E6%96%A4%E5%9C%A8%E5%A8%B1%E4%B9%90%E5%9C%88%E8%BF%98%E6%98%AF%E8%83%96%E5%AD%90&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 16,
+        "title": "暴雪大暴雪！黄河以南雨雪冰冻再增强",
+        "hot_value": "647万",
+        "hot_text": "647万",
+        "summary": "近期，持续雨雪冰冻天气影响我国多地。据气象预报，17日夜间起，黄河以南地区雨雪冰冻天气将再度增强，多地有大到暴雪，局地有大暴雪或特大暴雪。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/93680e3e520e690667b55c80b54c90c4",
+        "url": "https://www.baidu.com/s?wd=%E6%9A%B4%E9%9B%AA%E5%A4%A7%E6%9A%B4%E9%9B%AA%EF%BC%81%E9%BB%84%E6%B2%B3%E4%BB%A5%E5%8D%97%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E5%86%8D%E5%A2%9E%E5%BC%BA&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 17,
+        "title": "汤唯二胎产子后首次公开亮相",
+        "hot_value": "637万",
+        "hot_text": "637万",
+        "summary": "12月16日，汤唯二胎产后首次公开亮相品牌线下活动，中短发配风衣状态良好。此前，7月22日她在朋友圈晒照宣布二胎儿子出生，分享一家四口紧握的手，并称将开启一家四口旅行。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/ffb040e49a7eafc9dca2873ce039a377",
+        "url": "https://www.baidu.com/s?wd=%E6%B1%A4%E5%94%AF%E4%BA%8C%E8%83%8E%E4%BA%A7%E5%AD%90%E5%90%8E%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80%E4%BA%AE%E7%9B%B8&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 18,
+        "title": "日本记者：高市早苗自作多情令人羞耻",
+        "hot_value": "628万",
+        "hot_text": "628万",
+        "summary": "12月17日，日本资深记者发文批评高市早苗夸大日美会晤规格。此前16日，高市早苗发文称与特朗普举行了约35分钟的首脑会晤。记者指出该交谈仅为日常闲谈与外交礼仪，未被记入白宫日程，单方面称首脑会谈“太自作多情，令人羞耻，真是让人无语”。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/cd4225fa5b139f981fe1de84a1146f5a",
+        "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E8%AE%B0%E8%80%85%EF%BC%9A%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%87%AA%E4%BD%9C%E5%A4%9A%E6%83%85%E4%BB%A4%E4%BA%BA%E7%BE%9E%E8%80%BB&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 19,
+        "title": "美参院通过法案：禁售中国车至2042年",
+        "hot_value": "617万",
+        "hot_text": "617万",
+        "summary": "当地时间16日，美国参议院通过法案拟禁售中国汽车至2042年，法案仍需众议院表决并经特朗普签署生效。此前7月，参议院版本拟禁中资持股15%以上车企在美销售。随后门槛调整为2029年前对持股25%以上车企适用，2030年起降至20%。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/cded31c012e155158898b3cd1475f36e",
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%8F%82%E9%99%A2%E9%80%9A%E8%BF%87%E6%B3%95%E6%A1%88%EF%BC%9A%E7%A6%81%E5%94%AE%E4%B8%AD%E5%9B%BD%E8%BD%A6%E8%87%B32042%E5%B9%B4&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 20,
+        "title": "“搭子群” 擦边视频",
+        "hot_value": "608万",
+        "hot_text": "608万",
+        "summary": "网约车广告引流“找搭子”平台，付99.9元进VIP群，派单标注“是否需要喝酒”；记者抽50份女达人笔记，近四成含裸露照、三成多附擦边视频，平台却称“纯绿”。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/1d4e43267d4809e1319446918a89d1aa",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%90%AD%E5%AD%90%E7%BE%A4%E2%80%9D+%E6%93%A6%E8%BE%B9%E8%A7%86%E9%A2%91&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 21,
+        "title": "影迷直呼《复联5》烂片 并嘱咐记者打码",
+        "hot_value": "598万",
+        "hot_text": "598万",
+        "summary": "近日，杭州一影迷观看《复联5》后给出差评。因怕发言挨骂，该影迷提前嘱咐记者打码后疯狂输出辣评。其直言这是一部烂片，认为英雄行为逻辑很不明确，角色塑造很失败，仅凭情怀给出四分。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/2afc7de464239abb7239ac68869dc250",
+        "url": "https://www.baidu.com/s?wd=%E5%BD%B1%E8%BF%B7%E7%9B%B4%E5%91%BC%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E7%83%82%E7%89%87+%E5%B9%B6%E5%98%B1%E5%92%90%E8%AE%B0%E8%80%85%E6%89%93%E7%A0%81&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 22,
+        "title": "山东疯狂“刷”火箭",
+        "hot_value": "589万",
+        "hot_text": "589万",
+        "summary": "12月16日，力箭一号遥十六在山东日照附近海域点火升空。采用“一箭双星”的方式，将中国移动03星、泰景六号卫星精准送入530公里高度、倾角为55度的太阳同步轨道，发射任务取得圆满成功。网友感叹：山东疯狂“刷”火箭。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/39b9ae30d69df57f214b1a85a4c297f1",
+        "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E7%96%AF%E7%8B%82%E2%80%9C%E5%88%B7%E2%80%9D%E7%81%AB%E7%AE%AD&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 23,
+        "title": "中美元首晚宴细节：持续3个多小时",
+        "hot_value": "579万",
+        "hot_text": "579万",
+        "summary": "12月17日，美国财长贝森特透露中美元首晚宴细节。贝森特表示，美方9人及特朗普总统参与了晚宴，晚宴持续了大约3小时至3.5小时，就广泛议题进行了交流。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/7e2f310cb2e857394c2818aebbe13371",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E7%BB%86%E8%8A%82%EF%BC%9A%E6%8C%81%E7%BB%AD3%E4%B8%AA%E5%A4%9A%E5%B0%8F%E6%97%B6&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 24,
+        "title": "苹果头显多个门店几个月卖不出一台",
+        "hot_value": "569万",
+        "hot_text": "569万",
+        "summary": "12月17日，据报道，苹果正大幅收缩Vision Pro头显的销售和研发工作。该产品已无法在美国99%的苹果零售门店通过官网下单后到店取货，门店库存持续减少，部分门店数月未售出一台。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/0d23889f07836e314bd41df73dec077a",
+        "url": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%A4%B4%E6%98%BE%E5%A4%9A%E4%B8%AA%E9%97%A8%E5%BA%97%E5%87%A0%E4%B8%AA%E6%9C%88%E5%8D%96%E4%B8%8D%E5%87%BA%E4%B8%80%E5%8F%B0&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 25,
+        "title": "梅婷晒13岁女儿近照",
+        "hot_value": "561万",
+        "hot_text": "561万",
+        "summary": "近日，梅婷晒出13岁女儿快快的多张照片。照片中快快五官优越立体，与妈妈如同复制粘贴；打网球时手长脚长，身形抢眼且充满力量感。母女互动大片超级有爱。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/544c629a77d583e5f81b0afdf88e19f4",
+        "url": "https://www.baidu.com/s?wd=%E6%A2%85%E5%A9%B7%E6%99%9213%E5%B2%81%E5%A5%B3%E5%84%BF%E8%BF%91%E7%85%A7&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 26,
+        "title": "高市和意总理套近乎 日官员神情错愕",
+        "hot_value": "552万",
+        "hot_text": "552万",
+        "summary": "近日，日本首相官邸公布高市早苗与意大利总理梅洛尼会谈视频。视频中，高市满脸笑意直呼梅洛尼名字“焦尔吉娅”套近乎，而梅洛尼则称其为“尊敬的首相阁下”。一旁的日本内阁官员神情错愕，该场面引发日本网友群嘲，称“尴尬到脚趾抠地”。日媒指其屡被批失礼。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/ba6f3858b446f9b76d1ba0267c60fe84",
+        "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E5%92%8C%E6%84%8F%E6%80%BB%E7%90%86%E5%A5%97%E8%BF%91%E4%B9%8E+%E6%97%A5%E5%AE%98%E5%91%98%E7%A5%9E%E6%83%85%E9%94%99%E6%84%95&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 27,
+        "title": "大众集团劳资谈判聊崩：工人抬棺抗议",
+        "hot_value": "542万",
+        "hot_text": "542万",
+        "summary": "当地时间12月15日，大众集团与工会在德国茨维考工厂第二轮劳资谈判破裂。集团提出降本要求，工会拒绝将工厂存续与成本削减捆绑。当日约4000名工人聚集，部分人抬棺抗议。此前，大众拟2030年底前裁员10万人。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/74ddd590b6d2164ed2d5830b95dc27e3",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E4%BC%97%E9%9B%86%E5%9B%A2%E5%8A%B3%E8%B5%84%E8%B0%88%E5%88%A4%E8%81%8A%E5%B4%A9%EF%BC%9A%E5%B7%A5%E4%BA%BA%E6%8A%AC%E6%A3%BA%E6%8A%97%E8%AE%AE&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 28,
+        "title": "特朗普点名棒打“台独金孙”",
+        "hot_value": "532万",
+        "hot_text": "532万",
+        "summary": "当地时间12月15日晚，特朗普在中美元首晚宴上明确表示不支持台湾地区领导人的想法和举动。此前，特朗普已多次重申不支持台独，绿营屡屡辩解掩饰。此次特朗普前所未有地直接点名“台独金孙”赖清德，致使民进党当局鸦雀无声。这标志着台独叙事框架的柱子同时松动，中美已划出红线，台独死路一条。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/b8cde79e1173e6f869d6110286e22df6",
+        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E6%A3%92%E6%89%93%E2%80%9C%E5%8F%B0%E7%8B%AC%E9%87%91%E5%AD%99%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 29,
+        "title": "海底捞奖励一线员工近亿元黄金",
+        "hot_value": "524万",
+        "hot_text": "524万",
+        "summary": "今年12月，海底捞已陆续向近万名一线员工发放价值近1亿元黄金。员工在岗每满5年即可领取。此前，公司自2007年起便向老员工发黄金。在天津门店工作的员工称，历年积攒的奖励曾为购房首付出力，一名司龄30年的老员工已累计领到166克黄金。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/8994504d65b72657479baeb8bb7c3118",
+        "url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%A5%96%E5%8A%B1%E4%B8%80%E7%BA%BF%E5%91%98%E5%B7%A5%E8%BF%91%E4%BA%BF%E5%85%83%E9%BB%84%E9%87%91&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 30,
+        "title": "火箭雄鹿爆发冲突",
+        "hot_value": "512万",
+        "hot_text": "512万",
+        "summary": "12月17日，火箭主场迎战雄鹿首节末爆发冲突。伊森遭AJ·格林暗劲撞倒后起身将其推翻，申京亦与希姆斯抱摔。裁判回看后吹罚伊森一级恶意犯规，未将其驱逐。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/413427342a12508c858e822fc760e1fc",
+        "url": "https://www.baidu.com/s?wd=%E7%81%AB%E7%AE%AD%E9%9B%84%E9%B9%BF%E7%88%86%E5%8F%91%E5%86%B2%E7%AA%81&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 31,
+        "title": "多名落马官员违规使用虚假身份证件",
+        "hot_value": "502万",
+        "hot_text": "502万",
+        "summary": "近日，广东省人大常委会原委员何宁卡被开除党籍，通报指出其违规使用虚假居民身份证件。此前，水利部原副部长田学斌、哈尔滨音乐学院原党委书记关健等落马官员通报中也有此类表述。分析指出，此举本质是为腐败行为披上“隐身衣”，掩盖贪腐问题。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/589f2305ff614803fa6b1d35d5d9cc15",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%90%8D%E8%90%BD%E9%A9%AC%E5%AE%98%E5%91%98%E8%BF%9D%E8%A7%84%E4%BD%BF%E7%94%A8%E8%99%9A%E5%81%87%E8%BA%AB%E4%BB%BD%E8%AF%81%E4%BB%B6&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 32,
+        "title": "医院干部接受有偿陪侍 医院纪委回应",
+        "hot_value": "494万",
+        "hot_text": "494万",
+        "summary": "12月17日，记者从临沂市中医医院纪委了解到，“2名工作人员接受有偿陪侍”举报属实。此前12月16日，媒体曝光该公立三甲医院有干部涉有偿陪侍，被举报人称系喝醉被拉过去。院纪委透露，11月18日已对涉事人员立案调查，目前正进一步全面核实，将依法严肃处理。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/c545cd2a7aeda5de3f13a4bc9e9be7d2",
+        "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E5%B9%B2%E9%83%A8%E6%8E%A5%E5%8F%97%E6%9C%89%E5%81%BF%E9%99%AA%E4%BE%8D+%E5%8C%BB%E9%99%A2%E7%BA%AA%E5%A7%94%E5%9B%9E%E5%BA%94&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 33,
+        "title": "人民日报评“苹果糖”翻车",
+        "hot_value": "484万",
+        "hot_text": "484万",
+        "summary": "近日，某奶茶品牌新品“苹果糖”因“爆单”致店员熬糖易烫伤、压力倍增引发争议，网友呼吁下架该产品。《人民日报》评论指出，企业不应只顾制造热度而让员工承担风险，应扛起用工主体责任，将操作风险化解于培训，将额外工作量纳入薪酬考量。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/710f551c698997a32cb6e7316a98cba4",
+        "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96%E2%80%9D%E7%BF%BB%E8%BD%A6&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 34,
+        "title": "黄金价格上蹿下跳进入“猴市”",
+        "hot_value": "474万",
+        "hot_text": "474万",
+        "summary": "截至12月17日早上9点，现货黄金报3666.77美元/盎司，价格上蹿下跳进入“猴市”。现货黄金距离年内高点5598美元/盎司已回撤超30%，国内金饰克价年内跌超600元。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/a3c91b2e25468df67eb9684f650b181d",
+        "url": "https://www.baidu.com/s?wd=%E9%BB%84%E9%87%91%E4%BB%B7%E6%A0%BC%E4%B8%8A%E8%B9%BF%E4%B8%8B%E8%B7%B3%E8%BF%9B%E5%85%A5%E2%80%9C%E7%8C%B4%E5%B8%82%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 35,
+        "title": "菲副总统发黑白照：为最坏结果作准备",
+        "hot_value": "463万",
+        "hot_text": "463万",
+        "summary": "12月16日，菲律宾副总统莎拉在弹劾案裁决前夕发黑白照，称与人民站在一起并为最坏结果作准备；总统府回应称马科斯呼吁尊重接受裁决。此前莎拉曾表示，相关指控旨在破坏其2028年竞选总统计划。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/3e2cb8e06060b41567729301bbc2786b",
+        "url": "https://www.baidu.com/s?wd=%E8%8F%B2%E5%89%AF%E6%80%BB%E7%BB%9F%E5%8F%91%E9%BB%91%E7%99%BD%E7%85%A7%EF%BC%9A%E4%B8%BA%E6%9C%80%E5%9D%8F%E7%BB%93%E6%9E%9C%E4%BD%9C%E5%87%86%E5%A4%87&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 36,
+        "title": "全球订单涌来 “冷”装备火力全开",
+        "hot_value": "454万",
+        "hot_text": "454万",
+        "summary": "12月16日哈尔滨冰雪大世界开园，冰雪消费持续升温。目前，黑龙江、辽宁、山东等地冰雪装备企业满负荷生产，国产冰刀、滑雪服及手套等持续抢占海外市场。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/2595891103a365136a5c8e39f2355ef6",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E8%AE%A2%E5%8D%95%E6%B6%8C%E6%9D%A5+%E2%80%9C%E5%86%B7%E2%80%9D%E8%A3%85%E5%A4%87%E7%81%AB%E5%8A%9B%E5%85%A8%E5%BC%80&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 37,
+        "title": "小学生把“我重生了”写进作文",
+        "hot_value": "445万",
+        "hot_text": "445万",
+        "summary": "“我重生了，重生在了我十八岁那年……”这不是网络小说的开头，而是眼下一些小学生作文的第一句。此前12月1日，国家广电总局召开推进会要求防范成瘾沉迷。专家指出，沉迷是产品设计、内容导向与家庭环境共同作用，防沉迷需多方共担。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/c6485f7ab4c0410011e38489815f0eb6",
+        "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%8A%8A%E2%80%9C%E6%88%91%E9%87%8D%E7%94%9F%E4%BA%86%E2%80%9D%E5%86%99%E8%BF%9B%E4%BD%9C%E6%96%87&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 38,
+        "title": "河北县城 成了中产的“扫货天堂”",
+        "hot_value": "437万",
+        "hot_text": "437万",
+        "summary": "今年入冬以来，众多北京中产涌入河北固安等环京服装城扫货冬装。因内搭仅30元等低价优势，吸引大量消费者。此前，2014年北京疏解非核心功能，大红门等批发市场搬迁至河北，老主顾习惯追随。如今永定城已整改服务区分批零，年交易额持续增长，带动超18万人就业。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/e125d5de240b74995009a61f69dfe031",
+        "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8C%97%E5%8E%BF%E5%9F%8E+%E6%88%90%E4%BA%86%E4%B8%AD%E4%BA%A7%E7%9A%84%E2%80%9C%E6%89%AB%E8%B4%A7%E5%A4%A9%E5%A0%82%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 39,
+        "title": "奶茶界正式迎来超长时代 测评来了",
+        "hot_value": "428万",
+        "hot_text": "428万",
+        "summary": "博主与朋友一同进行“超长奶茶”大测评。测评发现，黑糖珍珠奶茶因吸不上来被淘汰，而巧克力草莓麻薯与超长草莓抹茶布蕾因高颜值及丰富口感被博主评为优胜者。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/0b0c637fec6a5f138a290f3264900367",
+        "url": "https://www.baidu.com/s?wd=%E5%A5%B6%E8%8C%B6%E7%95%8C%E6%AD%A3%E5%BC%8F%E8%BF%8E%E6%9D%A5%E8%B6%85%E9%95%BF%E6%97%B6%E4%BB%A3+%E6%B5%8B%E8%AF%84%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 40,
+        "title": "甲亢哥被重庆火锅辣破防",
+        "hot_value": "416万",
+        "hot_text": "416万",
+        "summary": "12月16日，美国网红“甲亢哥”开启他的第二次中国行，抵达重庆。当日晚，甲亢哥被当地火锅辣破防，直接啃生冬瓜解辣。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/cd4a83368311799881db90b02ce50a29",
+        "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E9%87%8D%E5%BA%86%E7%81%AB%E9%94%85%E8%BE%A3%E7%A0%B4%E9%98%B2&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 41,
+        "title": "90岁焦晃再演乾隆",
+        "hot_value": "409万",
+        "hot_text": "409万",
+        "summary": "12月16日晚，古装商海传奇剧《广州风云》同步登陆CCTV-8和爱奇艺，90岁的焦晃老爷子再度饰演乾隆成为观众热议话题。他的表演不怒自威，戏份虽不多，但分量极重，观众再次感叹：和郎世宁画上的乾隆好像啊！",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/c72f3d97fa969ddb5ea1e826bbefc3bc",
+        "url": "https://www.baidu.com/s?wd=90%E5%B2%81%E7%84%A6%E6%99%83%E5%86%8D%E6%BC%94%E4%B9%BE%E9%9A%86&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 42,
+        "title": "AI短剧《卿本红尘却相宜》爆火",
+        "hot_value": "398万",
+        "hot_text": "398万",
+        "summary": "AI短剧《卿本红尘却相宜》爆火，获数百万收藏，引发观众主动查阅宋朝史料。该剧背景设定在北宋宣和七年，通过考据宋代婚俗、还原宋画清雅色调等细节构建真实的宋代社会。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/bd66c362e325a6849d12ff041b9970a7",
+        "url": "https://www.baidu.com/s?wd=AI%E7%9F%AD%E5%89%A7%E3%80%8A%E5%8D%BF%E6%9C%AC%E7%BA%A2%E5%B0%98%E5%8D%B4%E7%9B%B8%E5%AE%9C%E3%80%8B%E7%88%86%E7%81%AB&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 43,
+        "title": "月嫂晕倒致婴儿重伤 家长：她疯狂减肥",
+        "hot_value": "389万",
+        "hot_text": "389万",
+        "summary": "12月15日，记者就“月嫂晕倒致婴儿摔伤”事件采访，双方各执一词。此前5月13日，西安市马先生花2万元请的“七星月嫂”在住家服务时晕倒，致新生儿摔成重伤一度病重。家长称月嫂疯狂减肥且年龄造假，要求退一赔三。月子会所称住家未签合同拒赔。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/78867b2734156956bd9644fb3faf3776",
+        "url": "https://www.baidu.com/s?wd=%E6%9C%88%E5%AB%82%E6%99%95%E5%80%92%E8%87%B4%E5%A9%B4%E5%84%BF%E9%87%8D%E4%BC%A4+%E5%AE%B6%E9%95%BF%EF%BC%9A%E5%A5%B9%E7%96%AF%E7%8B%82%E5%87%8F%E8%82%A5&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 44,
+        "title": "央视春晚主题、主标识发布",
+        "hot_value": "381万",
+        "hot_text": "381万",
+        "summary": "12月17日，中央广播电视总台发布《2027年春节联欢晚会》主题和主标识。2027年羊年春晚以“绵绵吉祥 喜气洋洋”为主题，主标识为“绵绵吉祥纹”，取羊角扶摇之姿寓意乘势而上。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/a15834dbd9bb42239fec8c4b0901b61b",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E3%80%81%E4%B8%BB%E6%A0%87%E8%AF%86%E5%8F%91%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 45,
+        "title": "个人养老金1.2万元额度将清零",
+        "hot_value": "368万",
+        "hot_text": "368万",
+        "summary": "2026年进入最后两周，个人养老金1.2万元存入额度即将清零，工行等十余家银行推出缴存激励。按照规则，该额度按自然年度计算，当年未用不能补缴。储户需算清节税、流动性和产品三笔账。‌‌",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/77914694ee28fe1b11448523d564420e",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 46,
+        "title": "专家：越来越多国家支持中国统一",
+        "hot_value": "360万",
+        "hot_text": "360万",
+        "summary": "",
+        "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%EF%BC%9A%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E5%9B%BD%E5%AE%B6%E6%94%AF%E6%8C%81%E4%B8%AD%E5%9B%BD%E7%BB%9F%E4%B8%80&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 47,
+        "title": "2名主播用直播打赏洗钱上千万获刑",
+        "hot_value": "351万",
+        "hot_text": "351万",
+        "summary": "",
+        "cover": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
+        "url": "https://www.baidu.com/s?wd=2%E5%90%8D%E4%B8%BB%E6%92%AD%E7%94%A8%E7%9B%B4%E6%92%AD%E6%89%93%E8%B5%8F%E6%B4%97%E9%92%B1%E4%B8%8A%E5%8D%83%E4%B8%87%E8%8E%B7%E5%88%91&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 48,
+        "title": "“悬疑片之王”回来了",
+        "hot_value": "339万",
+        "hot_text": "339万",
+        "summary": "近日，被誉为“悬疑片之王”的导演奥里奥尔·保罗推出新片《以他人之名》，该片由网飞出品，豆瓣评分8.4。影片讲述老人自首杀人，牵扯出其骗子儿子卷入谋杀案的故事。导演通过重新定义已知信息的层层反转剥开悬疑外壳，带来顶级智力交锋爽感。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/438900f440d9f04ab5ec3aa26332f72d",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%82%AC%E7%96%91%E7%89%87%E4%B9%8B%E7%8E%8B%E2%80%9D%E5%9B%9E%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 49,
+        "title": "联合国已无限逼近“无掌门人”状态",
+        "hot_value": "329万",
+        "hot_text": "329万",
+        "summary": "12月16日，联合国安理会第11轮非正式投票仍未能就新任秘书长人选达成共识。由于候选人遭反对且投票保密，外界不知具体投票情况。距现任秘书长古特雷斯卸任仅剩两周，联合国逼近“无掌门人”状态。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/25f2083b090dbf64d39cf95bce0907c3",
+        "url": "https://www.baidu.com/s?wd=%E8%81%94%E5%90%88%E5%9B%BD%E5%B7%B2%E6%97%A0%E9%99%90%E9%80%BC%E8%BF%91%E2%80%9C%E6%97%A0%E6%8E%8C%E9%97%A8%E4%BA%BA%E2%80%9D%E7%8A%B6%E6%80%81&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 50,
+        "title": "千禧年发型三件套爆火",
+        "hot_value": "324万",
+        "hot_text": "324万",
+        "summary": "时尚果然是个轮回，千禧年发型三件套杀疯了，斜刘海+彩色发夹，“葬爱家族”回归！杭州理发38年阿姨：现在年轻人都喜欢找我做“杀马特”，身高不够也不用增高鞋垫，发型可以长高一大截。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/7212641875c43a08130404152ccb5a98",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%83%E7%A6%A7%E5%B9%B4%E5%8F%91%E5%9E%8B%E4%B8%89%E4%BB%B6%E5%A5%97%E7%88%86%E7%81%AB&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      },
+      {
+        "rank": 51,
+        "title": "东契奇单节31分",
+        "hot_value": "310万",
+        "hot_text": "310万",
+        "summary": "12月17日，NBA湖人客场对阵森林狼，伤愈复出的东契奇首节15投11中狂砍31分，一人得分超越森林狼全队首节得分。此前，东契奇因小腿伤病缺席两场。此役他不仅刷新个人生涯单节得分纪录，还以36次单节20+追平科比并列历史第二。",
+        "cover": "https://fyb-2.cdn.bcebos.com/hotboard_image/3da24a0775062211c9fcbbc7f563f1f4",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%A5%91%E5%A5%87%E5%8D%95%E8%8A%8231%E5%88%86&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度"
+      }
+    ],
+    "抖音": [
+      {
+        "rank": 1,
+        "title": "羊年春晚主题主标识发布",
+        "hot_value": 11441765,
+        "hot_text": "1144.2万",
+        "summary": "热榜",
+        "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/oozPLAdNrEAxNcejBoFEgyDvAIA9sxCIIlf9Cz~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=b6NzYvuN4OF1ou2%2BT25gwHSZN5c%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E4%B8%BB%E6%A0%87%E8%AF%86%E5%8F%91%E5%B8%83",
+        "source": "抖音"
+      },
+      {
+        "rank": 2,
+        "title": "谷歌发布新版Gemini智能体",
+        "hot_value": 11353236,
+        "hot_text": "1135.3万",
+        "summary": "热榜",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oYIaiyhBivyiKKBIAwrtwPAkFI15CNnGYUZNQ~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=d9jPg6j0aCgF9L57Qlf9HDMu2ls%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83%E6%96%B0%E7%89%88Gemini%E6%99%BA%E8%83%BD%E4%BD%93",
+        "source": "抖音"
+      },
+      {
+        "rank": 3,
+        "title": "基层卫生健康发展十五五规划发布",
+        "hot_value": 11184540,
+        "hot_text": "1118.5万",
+        "summary": "热榜",
+        "cover": "https://p3-sign.douyinpic.com/tos-cn-p-0015/oEW5PbDhJBEgmA23LBLivDIBiAyiaIiTQIKkL~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=382sBE7FtCHYA5i9JG6PPryzl%2FM%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%9F%BA%E5%B1%82%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%8F%91%E5%B1%95%E5%8D%81%E4%BA%94%E4%BA%94%E8%A7%84%E5%88%92%E5%8F%91%E5%B8%83",
+        "source": "抖音"
+      },
+      {
+        "rank": 4,
+        "title": "特朗普：愿向中国出口更多芯片",
+        "hot_value": 11102820,
+        "hot_text": "1110.3万",
+        "summary": "热榜",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oEAX3cqTNIEmilIP0tBwyaIi8BIXBAQP8iQPE~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=c1Ve5iIjeMv3HzjSka7Dci6GUl4%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87",
+        "source": "抖音"
+      },
+      {
+        "rank": 5,
+        "title": "特朗普点名台湾地区领导人",
+        "hot_value": 10509661,
+        "hot_text": "1051.0万",
+        "summary": "热榜",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/ogLFMzFEC992GQeQBBFrAABDg4Dq5AorfoIA3r~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=QzQpNZH6WQ5L7hCUWdLGBbRoJ%2B0%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA",
+        "source": "抖音"
+      },
+      {
+        "rank": 6,
+        "title": "火爆AI圈的JEPA到底是什么",
+        "hot_value": 10411179,
+        "hot_text": "1041.1万",
+        "summary": "热榜",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/1e4968f4ece24703bb3ebcc83772c84d~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=VlQIaCyiNgArhi3m4ySrRGYODls%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%81%AB%E7%88%86AI%E5%9C%88%E7%9A%84JEPA%E5%88%B0%E5%BA%95%E6%98%AF%E4%BB%80%E4%B9%88",
+        "source": "抖音"
+      },
+      {
+        "rank": 7,
+        "title": "“刺死辱母者”十年后于欢做回于欢",
+        "hot_value": 9249799,
+        "hot_text": "925.0万",
+        "summary": "普通",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYPAQcikoIBQizBA8tzgfZiY1iICe6yANksUnB~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=ka5T9EJJs4QpnVA2v5e8kIY3Pr8%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E2%80%9C%E5%88%BA%E6%AD%BB%E8%BE%B1%E6%AF%8D%E8%80%85%E2%80%9D%E5%8D%81%E5%B9%B4%E5%90%8E%E4%BA%8E%E6%AC%A2%E5%81%9A%E5%9B%9E%E4%BA%8E%E6%AC%A2",
+        "source": "抖音"
+      },
+      {
+        "rank": 8,
+        "title": "雪中悍刀行动画开播",
+        "hot_value": 9230392,
+        "hot_text": "923.0万",
+        "summary": "普通",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMJJIzCWBAuIII7pFEADfCaAjfIDRFe8oGNScB~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=wSkE%2BWbLux9cr%2FgVuQDdiBJs6C8%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E5%BC%80%E6%92%AD",
+        "source": "抖音"
+      },
+      {
+        "rank": 9,
+        "title": "智能设计护航绿色巨轮航行",
+        "hot_value": 9185848,
+        "hot_text": "918.6万",
+        "summary": "热榜",
+        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMsirlyDIt9ADlkBgiQBfA8eoGAiB8UgoLV1Ii~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=pskN7oXqGgm5VoQUEWRLkaw60TA%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E6%99%BA%E8%83%BD%E8%AE%BE%E8%AE%A1%E6%8A%A4%E8%88%AA%E7%BB%BF%E8%89%B2%E5%B7%A8%E8%BD%AE%E8%88%AA%E8%A1%8C",
+        "source": "抖音"
+      },
+      {
+        "rank": 10,
+        "title": "东契奇复出首节砍下31分",
+        "hot_value": 9149514,
+        "hot_text": "915.0万",
+        "summary": "普通",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/owD7kmBAINPAkBwl4BY13IizQaiMjjy1IWSFP~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=uKQfSPe2Rw7rFheIX6bglob2TjU%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E4%B8%9C%E5%A5%91%E5%A5%87%E5%A4%8D%E5%87%BA%E9%A6%96%E8%8A%82%E7%A0%8D%E4%B8%8B31%E5%88%86",
+        "source": "抖音"
+      },
+      {
+        "rank": 11,
+        "title": "C罗双响获生涯991球",
+        "hot_value": 9122511,
+        "hot_text": "912.3万",
+        "summary": "热榜",
+        "cover": "https://p3-sign.douyinpic.com/tos-cn-i-dy/41e5c8234de64e89a7a921a3717dbe9f~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=HMrfYsnw6uc34nQkjXce8xPgRu0%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/C%E7%BD%97%E5%8F%8C%E5%93%8D%E8%8E%B7%E7%94%9F%E6%B6%AF991%E7%90%83",
+        "source": "抖音"
+      },
+      {
+        "rank": 12,
+        "title": "火箭战胜雄鹿终结连败",
+        "hot_value": 9119006,
+        "hot_text": "911.9万",
+        "summary": "普通",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/owFYYINDrBZfObxFEPJ2TAI8AALjfIYgY9IjIW~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=0iGM%2Fa7AzCBJcZ9%2FSmEwXQ1XT2s%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD%E6%88%98%E8%83%9C%E9%9B%84%E9%B9%BF%E7%BB%88%E7%BB%93%E8%BF%9E%E8%B4%A5",
+        "source": "抖音"
+      },
+      {
+        "rank": 13,
+        "title": "骑士130:112大胜魔术",
+        "hot_value": 9098598,
+        "hot_text": "909.9万",
+        "summary": "普通",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813/o0Af0F54AnW93D93IsTA9zAfAEEAIrVNgACjEC~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=MDjzAfrt9PvqmtqlR%2BRJUonc7ec%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E9%AA%91%E5%A3%AB130%3A112%E5%A4%A7%E8%83%9C%E9%AD%94%E6%9C%AF",
+        "source": "抖音"
+      },
+      {
+        "rank": 14,
+        "title": "弥补了无法坐滚筒洗衣机的遗憾",
+        "hot_value": 9091706,
+        "hot_text": "909.2万",
+        "summary": "热榜",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQGCIIUJh51AlFEHtViTBikAeA5BCgfDZEvQMB~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=E9Mjq85PathhrLpOVEYzxI0UEb4%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%BC%A5%E8%A1%A5%E4%BA%86%E6%97%A0%E6%B3%95%E5%9D%90%E6%BB%9A%E7%AD%92%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%9A%84%E9%81%97%E6%86%BE",
+        "source": "抖音"
+      },
+      {
+        "rank": 15,
+        "title": "抖音热点记忆2026",
+        "hot_value": 9085855,
+        "hot_text": "908.6万",
+        "summary": "普通",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/okicJZeAIAAftIUSI1tgHXwzDBijhsiBVPj272~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=mx6Hci68rcJfjDw2hC4cUtPS22I%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026",
+        "source": "抖音"
+      },
+      {
+        "rank": 16,
+        "title": "火影忍者手游自来也双形态爆料",
+        "hot_value": 9060257,
+        "hot_text": "906.0万",
+        "summary": "热榜",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/okHBJQZQjQAio3evfQLwCeCP6gIyTDGJWIp78L~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=VFS0GqIiLsPqy7Fk%2B70IdSOhY%2Bk%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8%E8%87%AA%E6%9D%A5%E4%B9%9F%E5%8F%8C%E5%BD%A2%E6%80%81%E7%88%86%E6%96%99",
+        "source": "抖音"
+      },
+      {
+        "rank": 17,
+        "title": "从mj时代进入到rdj时代",
+        "hot_value": 9049305,
+        "hot_text": "904.9万",
+        "summary": "热榜",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/okpfkFROAJO9FDolQCREPSMCIDEAHrjowCBeIh~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=ax5NhSwRF%2FtXN1TnWFPq2X2aGrM%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E4%BB%8Emj%E6%97%B6%E4%BB%A3%E8%BF%9B%E5%85%A5%E5%88%B0rdj%E6%97%B6%E4%BB%A3",
+        "source": "抖音"
+      },
+      {
+        "rank": 18,
+        "title": "新聊斋六个单元六种疯法",
+        "hot_value": 9042271,
+        "hot_text": "904.2万",
+        "summary": "热榜",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYAaHWBrAsAoyi3iyNEp2MAICPBN0BAEIiOPa~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=zXZy5Q5vJrCyOwbEEthds%2BWuv0E%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E6%96%B0%E8%81%8A%E6%96%8B%E5%85%AD%E4%B8%AA%E5%8D%95%E5%85%83%E5%85%AD%E7%A7%8D%E7%96%AF%E6%B3%95",
+        "source": "抖音"
+      },
+      {
+        "rank": 19,
+        "title": "奶龙IP方发布维权律师声明",
+        "hot_value": 8990161,
+        "hot_text": "899.0万",
+        "summary": "普通",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oYieLaIi405PPPBYBgftiiACBVInwQG8ARk1KA~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=UzNF%2FBjEN2wN6QOXIJsKpp8muuk%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%A5%B6%E9%BE%99IP%E6%96%B9%E5%8F%91%E5%B8%83%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E5%A3%B0%E6%98%8E",
+        "source": "抖音"
+      },
+      {
+        "rank": 20,
+        "title": "南方人来东北玩是真抗冻啊",
+        "hot_value": 8988245,
+        "hot_text": "898.8万",
+        "summary": "热榜",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oAGoEfeeDxKPsL8DSEHFA14sIhgTfQDA2oSTFk~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=MU0cDKntmkq%2BhhtDmYlOKwAUW0c%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%8D%97%E6%96%B9%E4%BA%BA%E6%9D%A5%E4%B8%9C%E5%8C%97%E7%8E%A9%E6%98%AF%E7%9C%9F%E6%8A%97%E5%86%BB%E5%95%8A",
+        "source": "抖音"
+      },
+      {
+        "rank": 21,
+        "title": "复联5到底值不值得看",
+        "hot_value": 8931981,
+        "hot_text": "893.2万",
+        "summary": "热榜",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQmfHif8AFE7HBxnINQBf8lgURiBRWuEABCiEE~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=qODhU%2B%2BT58xxhEeynHoID%2FTJP7c%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%A4%8D%E8%81%945%E5%88%B0%E5%BA%95%E5%80%BC%E4%B8%8D%E5%80%BC%E5%BE%97%E7%9C%8B",
+        "source": "抖音"
+      },
+      {
+        "rank": 22,
+        "title": "爱到尽头覆水难收",
+        "hot_value": 8858096,
+        "hot_text": "885.8万",
+        "summary": "知识",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYAC0FwZGG15DQfO9fzBinA9gDEaAI3Qyr5BI6~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=Z4fHeWmNBsD6PMQKWrcmMqpNz8Y%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%88%B1%E5%88%B0%E5%B0%BD%E5%A4%B4%E8%A6%86%E6%B0%B4%E9%9A%BE%E6%94%B6",
+        "source": "抖音"
+      },
+      {
+        "rank": 23,
+        "title": "好朋友是生活的解药",
+        "hot_value": 8842390,
+        "hot_text": "884.2万",
+        "summary": "普通",
+        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogBaAcIGCeeT0C4E9s9DDU8QKIL4X2AhTfGtfA~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=H3z63xbl1oYVdPG4g8TtnZ5eI%2Bo%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%A5%BD%E6%9C%8B%E5%8F%8B%E6%98%AF%E7%94%9F%E6%B4%BB%E7%9A%84%E8%A7%A3%E8%8D%AF",
+        "source": "抖音"
+      },
+      {
+        "rank": 24,
+        "title": "许宏宇用Seedance创作AI短片",
+        "hot_value": 8807701,
+        "hot_text": "880.8万",
+        "summary": "普通",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oQBdekBDkMQfanHGiI0QCcpiEiyiIA1HAIgAaG~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=Pj2t79KxnLdzVVSivyhRnh3rv%2Fo%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E8%AE%B8%E5%AE%8F%E5%AE%87%E7%94%A8Seedance%E5%88%9B%E4%BD%9CAI%E7%9F%AD%E7%89%87",
+        "source": "抖音"
+      },
+      {
+        "rank": 25,
+        "title": "广东加入全国下雪群聊",
+        "hot_value": 8745975,
+        "hot_text": "874.6万",
+        "summary": "普通",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0XM1e9WRAloBeTJQ3kOB74CEKE8gfwMBM4AgM~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=%2BgRsttCdchlMo%2F8fUhxKqlD%2F4kU%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%B9%BF%E4%B8%9C%E5%8A%A0%E5%85%A5%E5%85%A8%E5%9B%BD%E4%B8%8B%E9%9B%AA%E7%BE%A4%E8%81%8A",
+        "source": "抖音"
+      },
+      {
+        "rank": 26,
+        "title": "大鹏新喜剧人逢喜事定档春节",
+        "hot_value": 8727096,
+        "hot_text": "872.7万",
+        "summary": "娱乐",
+        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/ooIDrIE9oLCmABAucTAAFQGAEEDBieYIOgfF9Y~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=mFHeHdYaPTWSnpcpxbiCiB0Sj7U%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%A4%A7%E9%B9%8F%E6%96%B0%E5%96%9C%E5%89%A7%E4%BA%BA%E9%80%A2%E5%96%9C%E4%BA%8B%E5%AE%9A%E6%A1%A3%E6%98%A5%E8%8A%82",
+        "source": "抖音"
+      },
+      {
+        "rank": 27,
+        "title": "全抖音异人大集结",
+        "hot_value": 8681809,
+        "hot_text": "868.2万",
+        "summary": "热榜",
+        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMBJQoEDYifEQ3wIxrOBANQQRMFe79AICTBldw~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=nQ9ch4JwVZDkCzbfzRcDdUVkGrA%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%85%A8%E6%8A%96%E9%9F%B3%E5%BC%82%E4%BA%BA%E5%A4%A7%E9%9B%86%E7%BB%93",
+        "source": "抖音"
+      },
+      {
+        "rank": 28,
+        "title": "异环1.6版本上线",
+        "hot_value": 8410716,
+        "hot_text": "841.1万",
+        "summary": "热榜",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/ogAAAnWiA9rIfBmMwwBnVIeBNIc9iGigJ5bAcX~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=luns8WA%2ByQcxzbH34IhlU%2BXGJFM%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%BC%82%E7%8E%AF1.6%E7%89%88%E6%9C%AC%E4%B8%8A%E7%BA%BF",
+        "source": "抖音"
+      },
+      {
+        "rank": 29,
+        "title": "青稚和不齐舞团就这样迈进2027",
+        "hot_value": 8373929,
+        "hot_text": "837.4万",
+        "summary": "知识",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oAAaAADrCERJs9BQwOCfBFGIZDer5QQ1jj6J4g~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=y3WV7SE0fNu42hlDYcxmSrPnABU%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E9%9D%92%E7%A8%9A%E5%92%8C%E4%B8%8D%E9%BD%90%E8%88%9E%E5%9B%A2%E5%B0%B1%E8%BF%99%E6%A0%B7%E8%BF%88%E8%BF%9B2027",
+        "source": "抖音"
+      },
+      {
+        "rank": 30,
+        "title": "甲亢哥二次打卡重庆",
+        "hot_value": 8291161,
+        "hot_text": "829.1万",
+        "summary": "热榜",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oce7QBpewjns4RFiNjCJQY9VAGLUBWAKRpGGfI~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=9tGTiC05xenFbom2qc33u2Ll7Ak%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
+        "source": "抖音"
+      },
+      {
+        "rank": 31,
+        "title": "一口气看完复联5首场太爽了",
+        "hot_value": 8279665,
+        "hot_text": "828.0万",
+        "summary": "热榜",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/o44YLAODWF6lPhsFEAA9GAEBBJfhfQ6gT7IxAe~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=D%2BmTWLpKdsbxEh0YETMwd%2BXtNRM%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E4%B8%80%E5%8F%A3%E6%B0%94%E7%9C%8B%E5%AE%8C%E5%A4%8D%E8%81%945%E9%A6%96%E5%9C%BA%E5%A4%AA%E7%88%BD%E4%BA%86",
+        "source": "抖音"
+      },
+      {
+        "rank": 32,
+        "title": "是时候在擂台上一决高下了",
+        "hot_value": 8216646,
+        "hot_text": "821.7万",
+        "summary": "知识",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQIhIBE19MKIAsDrWFM5fuhfSDmA0EEweSTRCa~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=boDsjqxfbotjYTD3RjHfbXIqEQI%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E6%98%AF%E6%97%B6%E5%80%99%E5%9C%A8%E6%93%82%E5%8F%B0%E4%B8%8A%E4%B8%80%E5%86%B3%E9%AB%98%E4%B8%8B%E4%BA%86",
+        "source": "抖音"
+      },
+      {
+        "rank": 33,
+        "title": "万磁王依旧场面人",
+        "hot_value": 8134006,
+        "hot_text": "813.4万",
+        "summary": "热榜",
+        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/o4cRvQIQQBAW9RPeX2Laf5Q6emRABBANGC77DJ~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=Ev33vFsdQoqsMYdE7dMr5Mk4PHg%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E4%B8%87%E7%A3%81%E7%8E%8B%E4%BE%9D%E6%97%A7%E5%9C%BA%E9%9D%A2%E4%BA%BA",
+        "source": "抖音"
+      },
+      {
+        "rank": 34,
+        "title": "复联5看完我先说",
+        "hot_value": 8050911,
+        "hot_text": "805.1万",
+        "summary": "热榜",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oEIhIEA9eUokA1B1NiUifyvP1i2AKiGgNCKcBH~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=zD3SusX26fyqL3uK3CNR4RJU6P4%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%A4%8D%E8%81%945%E7%9C%8B%E5%AE%8C%E6%88%91%E5%85%88%E8%AF%B4",
+        "source": "抖音"
+      },
+      {
+        "rank": 35,
+        "title": "雪中悍刀行吴素升境杀疯了",
+        "hot_value": 8005063,
+        "hot_text": "800.5万",
+        "summary": "普通",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/osi1EhfBoIwqeW1A2RDO8kXajBpA9iMaiEMyIw~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=%2BxPNxDKmtg8J%2FKJ%2BKXuixZRI%2BZc%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%90%B4%E7%B4%A0%E5%8D%87%E5%A2%83%E6%9D%80%E7%96%AF%E4%BA%86",
+        "source": "抖音"
+      },
+      {
+        "rank": 36,
+        "title": "猗窝座雪地术式展开",
+        "hot_value": 7926843,
+        "hot_text": "792.7万",
+        "summary": "知识",
+        "cover": "https://p3-sign.douyinpic.com/tos-cn-p-0015/osV7iQEsodczjhakBpvel2AADfAYFBD2eCiWyI~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=X%2FC8q2PI4lck%2FS%2F67FNpaXZ2kr0%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%8C%97%E7%AA%9D%E5%BA%A7%E9%9B%AA%E5%9C%B0%E6%9C%AF%E5%BC%8F%E5%B1%95%E5%BC%80",
+        "source": "抖音"
+      },
+      {
+        "rank": 37,
+        "title": "我的音准天赋藏不住了",
+        "hot_value": 7838526,
+        "hot_text": "783.9万",
+        "summary": "知识",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0Q72EWABmefAXyAGBIo4QLhsTCCLAeKIHBpOp~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=Z4%2FUu7OeiYMlmj6jyF27UAbSPTQ%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E9%9F%B3%E5%87%86%E5%A4%A9%E8%B5%8B%E8%97%8F%E4%B8%8D%E4%BD%8F%E4%BA%86",
+        "source": "抖音"
+      },
+      {
+        "rank": 38,
+        "title": "复仇者联盟5口碑",
+        "hot_value": 7819541,
+        "hot_text": "782.0万",
+        "summary": "热榜",
+        "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oshAUEIeRPGf2EA3IWNALThCe3IMUsQD8eQRtq~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=SATT0SflKVqgHjaSkSBOM9zgl8c%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E5%8F%A3%E7%A2%91",
+        "source": "抖音"
+      },
+      {
+        "rank": 39,
+        "title": "展示我的跨年穿搭",
+        "hot_value": 7817682,
+        "hot_text": "781.8万",
+        "summary": "普通",
+        "cover": "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/owGvabANAEEInsiyThPiAmAohsPA2A0XBAMLp~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=IwuY5UHiLZ0mixgIGpF6jxGp6c0%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%B1%95%E7%A4%BA%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
+        "source": "抖音"
+      },
+      {
+        "rank": 40,
+        "title": "皮草穿搭美就完事了",
+        "hot_value": 7816356,
+        "hot_text": "781.6万",
+        "summary": "普通",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAesze2ADWGdc62IetLkfIAJTkA1QAJaWwA42A~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=z6rP5KJmQgTHQg4CKPnfTQ5atUE%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%9A%AE%E8%8D%89%E7%A9%BF%E6%90%AD%E7%BE%8E%E5%B0%B1%E5%AE%8C%E4%BA%8B%E4%BA%86",
+        "source": "抖音"
+      },
+      {
+        "rank": 41,
+        "title": "点亮我的年度旅行足迹",
+        "hot_value": 7783698,
+        "hot_text": "778.4万",
+        "summary": "普通",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oYI0lCciv8dZZZBA6qAPEUBUAXAiMAKxCAixa~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=Fh12Q9yPJKHG9iAflaeV6gT14gE%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%82%B9%E4%BA%AE%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%97%85%E8%A1%8C%E8%B6%B3%E8%BF%B9",
+        "source": "抖音"
+      },
+      {
+        "rank": 42,
+        "title": "奶茶界正式迎来超长时代",
+        "hot_value": 7783518,
+        "hot_text": "778.4万",
+        "summary": "普通",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4hJbQ6gDmrAOZeZJTE6BFIA9A3DQgNCAQf5W9~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=mKzJZtklzbUI0TbmL3b9bQaj3VQ%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E5%A5%B6%E8%8C%B6%E7%95%8C%E6%AD%A3%E5%BC%8F%E8%BF%8E%E6%9D%A5%E8%B6%85%E9%95%BF%E6%97%B6%E4%BB%A3",
+        "source": "抖音"
+      },
+      {
+        "rank": 43,
+        "title": "一觉醒来抖音火花开花了",
+        "hot_value": 7778106,
+        "hot_text": "777.8万",
+        "summary": "普通",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oMfrQJ9AAnBI4hOi9Hi9fEA3E5AiIwC8R9AniA~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=dJZYvFGNEKSw7qgp8EgFrgHLIe4%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E4%B8%80%E8%A7%89%E9%86%92%E6%9D%A5%E6%8A%96%E9%9F%B3%E7%81%AB%E8%8A%B1%E5%BC%80%E8%8A%B1%E4%BA%86",
+        "source": "抖音"
+      },
+      {
+        "rank": 44,
+        "title": "跨过2026迎接2027",
+        "hot_value": 7772929,
+        "hot_text": "777.3万",
+        "summary": "知识",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0WrEGfAJCgQ0AL79BXgbNpEEPB4ALeRecSGIA~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=wNUsxbiG7QL7usMMH%2Fa2oh4WsEQ%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E8%B7%A8%E8%BF%872026%E8%BF%8E%E6%8E%A52027",
+        "source": "抖音"
+      },
+      {
+        "rank": 45,
+        "title": "武汉现实版雪国列车来了",
+        "hot_value": 7765287,
+        "hot_text": "776.5万",
+        "summary": "热榜",
+        "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/o4wCGDgQEgPpwi4B5ITP5ACib4ayXPIlTbvFA~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=Gn35pBeq60QNBZfF6f8pAwaoMf8%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E6%AD%A6%E6%B1%89%E7%8E%B0%E5%AE%9E%E7%89%88%E9%9B%AA%E5%9B%BD%E5%88%97%E8%BD%A6%E6%9D%A5%E4%BA%86",
+        "source": "抖音"
+      },
+      {
+        "rank": 46,
+        "title": "交换南京雪景神图",
+        "hot_value": 7743491,
+        "hot_text": "774.3万",
+        "summary": "热榜",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-v-275423/oM9ZM5AgILGZMM6LfgEHWneIZTrC2TIfQYQReR~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=WPzu6%2FqxrgsPnGn7y%2BTEP7NZWAo%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E5%8D%97%E4%BA%AC%E9%9B%AA%E6%99%AF%E7%A5%9E%E5%9B%BE",
+        "source": "抖音"
+      },
+      {
+        "rank": 47,
+        "title": "秋冬不露腿穿搭也可以很漂亮",
+        "hot_value": 7742947,
+        "hot_text": "774.3万",
+        "summary": "热榜",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAAQwE0A9DIIrAoffAYHA6OKWHXDACFtoH1ExW~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=nPvDNniWYAcextkMZjOEg%2ByAX4E%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E4%B8%8D%E9%9C%B2%E8%85%BF%E7%A9%BF%E6%90%AD%E4%B9%9F%E5%8F%AF%E4%BB%A5%E5%BE%88%E6%BC%82%E4%BA%AE",
+        "source": "抖音"
+      },
+      {
+        "rank": 48,
+        "title": "雪地霉豆腐又玩上了",
+        "hot_value": 7734545,
+        "hot_text": "773.5万",
+        "summary": "普通",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oc3Uw1D4QFArQABISHEDfzASA4Mhf9XgrgIEgu~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=UL7p36%2BXosspcIBVyXCtYy18iFk%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E9%9B%AA%E5%9C%B0%E9%9C%89%E8%B1%86%E8%85%90%E5%8F%88%E7%8E%A9%E4%B8%8A%E4%BA%86",
+        "source": "抖音"
+      },
+      {
+        "rank": 49,
+        "title": "我来给新聊斋剪一刀",
+        "hot_value": 7728848,
+        "hot_text": "772.9万",
+        "summary": "热榜",
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocj7KXPoiMlyAtSAvxAPiA3GqiwKAICEBaBA9~noop.jpeg?lk3s=bfd515bb&x-expires=1797508800&x-signature=gAG3S89V5fx5JqM7PKZju6BltOw%3D&from=3218412987",
+        "url": "https://www.douyin.com/search/%E6%88%91%E6%9D%A5%E7%BB%99%E6%96%B0%E8%81%8A%E6%96%8B%E5%89%AA%E4%B8%80%E5%88%80",
+        "source": "抖音"
+      }
+    ]
+  }
+}
